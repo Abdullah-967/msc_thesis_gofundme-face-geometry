@@ -1,0 +1,10 @@
+column,description,source
+campaign_id,Campaign key (join key to the FS3 model table),campaign_id
+boxes_source,stored: validation-run reference boxes. detected: this run called the detector,notebook 03
+settings_run,Validation run that supplied the variant and the threshold,face-validation runs
+primary_variant,Primary detector variant,candidate_ranking.csv
+primary_threshold,Score threshold applied to primary_boxes when the model features were built,candidate_ranking.csv
+primary_boxes,"JSON [[x0, y0, x1, y1, score], ...] for candidates with score >= 0.3. Unclipped. Not a model input",notebook 03 step 6 detectors
+robustness_variant,Robustness detector variant. Sensitivity table only,candidate_ranking.csv
+robustness_threshold,Score threshold applied to robustness_boxes,candidate_ranking.csv
+robustness_boxes,"JSON [[x0, y0, x1, y1, score], ...] for candidates with score >= 0.3. Unclipped. Not a model input",notebook 03 step 6 detectors

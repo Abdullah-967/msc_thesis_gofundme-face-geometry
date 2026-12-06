@@ -1,0 +1,33 @@
+{
+  "campaign_id": "debbie-poten",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        205.48248228578626,
+        29.578699884069295,
+        483.65024767173924,
+        388.21394852381405
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 406,
+  "image_sha256": "cfc8781466de4df614c1b0e2ed9c684754cef797ea0d79bdfa9f0c0778329e0d",
+  "image_type": "photo",
+  "image_width": 718,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "close-up",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:40:38.034938+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 37,
+  "status": "reviewed"
+}

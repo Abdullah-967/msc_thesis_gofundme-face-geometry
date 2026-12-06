@@ -1,0 +1,11 @@
+column,description,source
+campaign_id,Campaign key (join key for FS2/FS3 and fs1_audit.csv),campaign_id
+goal,Fundraising goal in USD (US only). Target threshold; not a model input,goal
+desc_chars,Characters in sanitized text_clean. Stored; not a model input,text_clean (text_sanitized.csv)
+log_goal,log1p(goal). The only goal model input,goal
+category_primary,Category of the kept row (sole category model input),category
+census_region,Census region from state_code (Northeast/Midwest/South/West),city
+launch_weekend,1 if launch_date is Saturday or Sunday (recorded clock),launch_date
+desc_words,Whitespace-separated words in sanitized text_clean,text_clean (text_sanitized.csv)
+mean_word_length,desc_chars / desc_words on sanitized text_clean; 0 if desc_words is 0,text_clean (text_sanitized.csv)
+goal_met_30d,TARGET: raised_30d >= goal,derived

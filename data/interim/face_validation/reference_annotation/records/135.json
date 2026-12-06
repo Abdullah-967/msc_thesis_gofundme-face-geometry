@@ -1,0 +1,33 @@
+{
+  "campaign_id": "my-precious-angel-gavin-hayes",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        139.00381361979868,
+        127.61754483963853,
+        226.65161499315377,
+        223.61275586759888
+      ]
+    }
+  ],
+  "has_animal": true,
+  "image_height": 610,
+  "image_sha256": "e929141a353a14020cd2bf5e48e2095663bdd6d5c85816e99b09aacc22f57877",
+  "image_type": "photo",
+  "image_width": 1080,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "man fishing, fish jumping",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:47:01.849145+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 135,
+  "status": "reviewed"
+}

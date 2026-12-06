@@ -1,0 +1,3 @@
+column,description,source
+campaign_id,Campaign key (join key to the FS2 model table),campaign_id
+exif_transposed,1 if EXIF orientation changed the pixel axes. Not a model input,EXIF Orientation

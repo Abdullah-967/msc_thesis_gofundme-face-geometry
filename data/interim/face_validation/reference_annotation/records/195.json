@@ -1,0 +1,60 @@
+{
+  "campaign_id": "vivianes-expenses",
+  "category": "Medical",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        56.21827495605065,
+        117.72311822340765,
+        120.86648404502436,
+        199.40937586142792
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        218.8899932106487,
+        132.85020297118916,
+        281.8186657614199,
+        206.67037654036307
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        346.5625884819249,
+        18.48944227796079,
+        413.12176137216363,
+        109.85703415456123
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        445.19118103746047,
+        284.72613383891576,
+        500.85885290929656,
+        356.7310572383558
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 389,
+  "image_sha256": "c1cf21b2d6771579f44ee872cacc29b146e8788866eab6cc3292b168724f1cc1",
+  "image_type": "photo",
+  "image_width": 583,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "3:2 image; family of four",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:50:38.259594+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 195,
+  "status": "reviewed"
+}

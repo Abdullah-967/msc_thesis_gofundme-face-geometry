@@ -1,0 +1,60 @@
+{
+  "campaign_id": "in-the-memory-of-giovanny-calzada",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        902.1276767860386,
+        161.53611256537863,
+        1074.5596542762382,
+        358.7784465289884
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        665.1887724649728,
+        300.4741088164748,
+        842.5828212498545,
+        507.6405853694486
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        440.65504638061196,
+        182.62491556777718,
+        658.9861833466202,
+        419.563819888843
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        207.43769553055762,
+        276.9042701667353,
+        378.62915519708685,
+        481.589711072368
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 725,
+  "image_sha256": "b659359d2246efb1bc1c8582e599c84b82e735bf51b7bb41c65f900e1e981b11",
+  "image_type": "photo",
+  "image_width": 1284,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "selfie of four; small blurred crowd faces in background counted as ambiguous",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:44:51.622340+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 106,
+  "status": "reviewed"
+}

@@ -1,0 +1,11 @@
+column,description,source
+campaign_id,Unique campaign join key sorted ascending,data/processed/fs1.csv
+category_primary,Primary campaign category from retained snapshot,data/processed/fs1.csv
+goal_met_30d,Binary 30-day goal attainment target (0 or 1),data/processed/fs1.csv
+stratum,Composite 10-level stratification key (<category_primary>__<goal_met_30d>),derived
+outer_fold,Stratified 5-fold outer test index (0..4),derived (seed=42)
+inner_fold_0,Stratified 5-fold inner validation index (0..4) where outer_fold != 0; -1 where outer_fold == 0,derived (seed=42)
+inner_fold_1,Stratified 5-fold inner validation index (0..4) where outer_fold != 1; -1 where outer_fold == 1,derived (seed=43)
+inner_fold_2,Stratified 5-fold inner validation index (0..4) where outer_fold != 2; -1 where outer_fold == 2,derived (seed=44)
+inner_fold_3,Stratified 5-fold inner validation index (0..4) where outer_fold != 3; -1 where outer_fold == 3,derived (seed=45)
+inner_fold_4,Stratified 5-fold inner validation index (0..4) where outer_fold != 4; -1 where outer_fold == 4,derived (seed=46)

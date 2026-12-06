@@ -1,0 +1,21 @@
+block,feature,display_label,term_type,oof_mean_abs_log_odds,oof_fold_sd_abs_log_odds,oof_sd_log_odds,curve_min_log_odds,curve_max_log_odds,curve_span_log_odds
+FS1: Goal,log_goal,Goal (log USD),continuous,0.9571,0.0235,1.2535,-3.8873,6.2727,10.16
+FS1: Category,category_primary,Category,categorical,0.7755,0.0083,0.9021,-1.4683,0.8228,2.2911
+FS3: Face Geometry,face_prominence_P,Face prominence P,continuous,0.1896,0.0549,0.28,-0.8109,0.3405,1.1514
+FS1: Effort,mean_word_length,Mean word length,continuous,0.1832,0.0057,0.2271,-0.6256,0.4895,1.1151
+FS3: Face Geometry,face_area_total_ratio,Face union area,continuous,0.1128,0.0281,0.1576,-0.2658,0.3611,0.6269
+FS2: Generic Visuals,img_height,Image height (px),continuous,0.1078,0.0763,0.1672,-0.0933,0.3312,0.4245
+FS2: Generic Visuals,img_width,Image width (px),continuous,0.1052,0.0841,0.1612,-0.0488,0.0806,0.1294
+FS1: Timing & Region,census_region,Census region,categorical,0.1048,0.0118,0.1292,-0.1502,0.2326,0.3827
+FS3: Face Geometry,face_none,No face (k = 0),binary,0.0961,0.0217,0.1108,-0.1803,0.0655,0.2459
+FS2: Generic Visuals,img_sharpness,Sharpness,continuous,0.0724,0.0127,0.0875,-0.1159,0.2009,0.3167
+FS2: Generic Visuals,img_brightness,Brightness,continuous,0.0513,0.0138,0.0771,-0.0897,0.339,0.4287
+FS2: Generic Visuals,img_colorfulness,Colorfulness,continuous,0.0507,0.0225,0.0692,-0.1942,0.0628,0.2569
+FS2: Generic Visuals,img_saturation,Saturation,continuous,0.0478,0.0056,0.0705,-0.048,0.2826,0.3306
+FS3: Face Geometry,face_largest_centeredness,Face centeredness,continuous,0.0453,0.0154,0.0631,-0.0994,0.1175,0.2169
+FS3: Face Geometry,face_multi,Multi-face (k ≥ 2),binary,0.0263,0.0139,0.0313,-0.013,0.0279,0.0409
+FS3: Face Geometry,face_count,Face count,continuous,0.0203,0.0128,0.0359,-0.1405,0.0226,0.163
+FS2: Generic Visuals,img_aspect_ratio,Aspect ratio,continuous,0.0179,0.0063,0.0593,-0.2476,0.019,0.2666
+FS2: Generic Visuals,img_contrast,Contrast,continuous,0.0123,0.0029,0.0221,-0.0856,0.0144,0.1
+FS1: Effort,desc_words,Description words,continuous,0.0107,0.0045,0.0167,-0.0173,0.0427,0.06
+FS1: Timing & Region,launch_weekend,Weekend launch,binary,0.0073,0.0069,0.0112,-0.0044,0.0139,0.0183

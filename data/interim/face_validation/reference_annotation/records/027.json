@@ -1,0 +1,33 @@
+{
+  "campaign_id": "brendons-funeral",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        825.2363346386398,
+        48.95879327953742,
+        1005.7761202100255,
+        301.97805481023863
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 770,
+  "image_sha256": "c20588f83c0724aa89651bdeaade517f5ec589deefb84e5a02860917be12c38a",
+  "image_type": "photo",
+  "image_width": 1364,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "black and white",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:39:17.228107+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 27,
+  "status": "reviewed"
+}

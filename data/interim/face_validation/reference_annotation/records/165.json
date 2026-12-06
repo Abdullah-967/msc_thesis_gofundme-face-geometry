@@ -1,0 +1,33 @@
+{
+  "campaign_id": "ryan-marsan-family",
+  "category": "Medical",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        648.6196539903226,
+        165.81635495888202,
+        796.0905578883485,
+        371.7191264391447
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 813,
+  "image_sha256": "2ab2c904c42507f5ca439568e05e0d8e7100e761424b8f32255d63b4eeec97fa",
+  "image_type": "photo",
+  "image_width": 1440,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "groom on beach",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:48:42.490920+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 165,
+  "status": "reviewed"
+}

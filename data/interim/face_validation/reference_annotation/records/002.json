@@ -1,0 +1,23 @@
+{
+  "campaign_id": "5k9weq-rent-payments-and-food",
+  "category": "Financial Emergency",
+  "checked": true,
+  "confirm_no_faces": true,
+  "faces": [],
+  "has_animal": false,
+  "image_height": 300,
+  "image_sha256": "f3b0ef578e4b601f7de408cf303d80abf32704af7c44084f20fa36eacb42d722",
+  "image_type": "text_graphic",
+  "image_width": 530,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:38:05.910570+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 2,
+  "status": "reviewed"
+}

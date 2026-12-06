@@ -1,0 +1,46 @@
+{
+  "comment": "Detector settings shared by notebook and CLI. Each run writes a new directory under runs/.",
+  "images_dir": "data/raw/cover_images_original",
+  "out_dir": "data/interim/face_validation/runs",
+  "seed": 42,
+  "n_boot": 2000,
+  "det_max_side": 1280,
+  "pads": [
+    0.15,
+    0.3
+  ],
+  "thresholds": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.97,
+    0.98,
+    0.99,
+    0.995,
+    0.999
+  ],
+  "hit_iou": 0.3,
+  "selection_rule": {
+    "text": "Per variant: threshold with the highest balanced accuracy (BA), first in sweep order on ties. Within a detector family, then across families: candidates are those within 0.01 BA of the best; pick the highest rho_P (Spearman of largest-face P vs reference, P = 0 without a face), then higher BA. Primary = first family, robustness = second family, third family rejected.",
+    "ba_tie": 0.01,
+    "declared": "Rule fixed on 2026-10-29 before evaluating padded variants on the 194-cover human reference. Outcome variable never read."
+  },
+  "threads_reference": 4,
+  "workers": 3,
+  "threads_per_worker": 3,
+  "weights_sha256": {
+    "det_10g.onnx": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+    "face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  }
+}

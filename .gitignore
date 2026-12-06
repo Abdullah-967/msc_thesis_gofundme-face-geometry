@@ -1,0 +1,31 @@
+# Local environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# MDCC source table and original (unblurred) photos
+data/raw/
+
+# Campaign text, regenerable encodings, and archival intermediates
+data/interim/text_sanitized.csv
+data/interim/text_excision_audit.csv
+data/interim/text_encodings/*
+!data/interim/text_encodings/manifest.json
+data/interim/snapshot_*/
+data/interim/fs1_all_countries_*.parquet
+data/interim/fs2_sample_pilot.csv
+
+# Detector weights (URLs and SHA-256 in models/README.md)
+models/face_detectors/
+
+# Cover-photo detector examples (derived from restricted MDCC originals; regenerated locally)
+notebooks/face_detection/figures/detector_example_*.png
+notebooks/face_detection/figures/03c_mtcnn_cover_examples.*
+
+# Scratch notebooks
+notebooks/**/*playground*.ipynb
+
+# Local MLflow tracking database & full run artifacts (curated summaries live in results/)
+mlruns/

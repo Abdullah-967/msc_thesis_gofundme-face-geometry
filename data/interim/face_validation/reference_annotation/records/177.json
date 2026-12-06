@@ -1,0 +1,69 @@
+{
+  "campaign_id": "support-for-carters-partner-and-children",
+  "category": "Financial Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        550.2706959142392,
+        48.77634841757515,
+        710.647236174096,
+        265.6235014449871
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        125.61168790222443,
+        457.62358485467473,
+        275.82351786392115,
+        640.5883702215534
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        354.88237573849835,
+        467.7882951528346,
+        496.05890765738627,
+        639.4589579662023
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        927.4943892015076,
+        203.50582740067637,
+        1101.4238765255775,
+        422.61180493879044
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        66.88225062396705,
+        46.51752390687295,
+        280.34116688532555,
+        327.74117548929775
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 660,
+  "image_sha256": "54d477306717b5c42962362e6a484fb43a1ae93865cbc916519c1b0b2b615d5b",
+  "image_type": "photo",
+  "image_width": 1169,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "family of five; girl looks composited in",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:49:05.379828+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 177,
+  "status": "reviewed"
+}

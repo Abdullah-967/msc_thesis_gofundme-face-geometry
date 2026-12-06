@@ -1,0 +1,30 @@
+{
+  "images": 194,
+  "face_images": 141,
+  "no_face_images": 53,
+  "face_boxes": 329,
+  "max_faces_in_image": 37,
+  "tiny_faces": 18,
+  "ambiguous_faces": 10,
+  "statuses": {
+    "reviewed": 194
+  },
+  "followup_images": 0,
+  "images_with_unset_scene_fields": 0,
+  "mode": "published",
+  "limit": null,
+  "scored_images": 194,
+  "scored_face_images": 141,
+  "scored_no_face_images": 53,
+  "scored_faces": 329,
+  "unresolved_geometry_images": 0,
+  "full_population_extracted": false,
+  "covers": {
+    "weights_sha256_ok": true,
+    "fs1_covers_present": 14563,
+    "fs1_covers_bytes_match_file_list": 14563,
+    "covers_sha_checked": 194,
+    "covers_sha_match": 194
+  },
+  "live_annotations_changed": 0
+}

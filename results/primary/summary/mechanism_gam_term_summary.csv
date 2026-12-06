@@ -1,0 +1,21 @@
+block,feature,display_label,term_type,oof_mean_abs_log_odds,oof_fold_sd_abs_log_odds,oof_sd_log_odds,curve_min_log_odds,curve_max_log_odds,curve_span_log_odds
+FS1: Goal,log_goal,Goal (log USD),continuous,0.9602,0.0231,1.2573,-3.8959,6.2888,10.1847
+FS1: Category,category_primary,Category,categorical,0.768,0.009,0.8923,-1.4455,0.8139,2.2594
+FS1: Effort,mean_word_length,Mean word length,continuous,0.183,0.0059,0.2269,-0.6245,0.4913,1.1158
+FS3: Face Geometry,face_prominence_P,Face prominence P,continuous,0.1571,0.0563,0.2528,-0.9338,0.2648,1.1986
+FS3: Face Geometry,face_none,No face (k = 0),binary,0.1214,0.0207,0.1325,-0.1944,0.0883,0.2826
+FS2: Generic Visuals,img_height,Image height (px),continuous,0.1075,0.077,0.167,-0.1097,0.3113,0.421
+FS2: Generic Visuals,img_width,Image width (px),continuous,0.1052,0.086,0.162,-0.0622,0.0998,0.162
+FS1: Timing & Region,census_region,Census region,categorical,0.1052,0.012,0.1289,-0.1519,0.2298,0.3817
+FS3: Face Geometry,face_area_total_ratio,Face union area,continuous,0.0857,0.0351,0.1332,-0.2018,0.3715,0.5733
+FS2: Generic Visuals,img_sharpness,Sharpness,continuous,0.0721,0.0123,0.0874,-0.1151,0.2049,0.3199
+FS2: Generic Visuals,img_brightness,Brightness,continuous,0.0542,0.0143,0.081,-0.0986,0.3542,0.4528
+FS2: Generic Visuals,img_saturation,Saturation,continuous,0.0485,0.0062,0.0718,-0.0491,0.2961,0.3453
+FS2: Generic Visuals,img_colorfulness,Colorfulness,continuous,0.0466,0.0222,0.0644,-0.1688,0.0575,0.2263
+FS3: Face Geometry,face_multi,Multi-face (k ≥ 2),binary,0.0416,0.0204,0.0497,-0.0297,0.0702,0.0998
+FS3: Face Geometry,face_largest_centeredness,Face centeredness,continuous,0.0365,0.0182,0.0571,-0.0759,0.1588,0.2347
+FS3: Face Geometry,face_count,Face count,continuous,0.0277,0.0117,0.0537,-0.2293,0.0318,0.2611
+FS2: Generic Visuals,img_aspect_ratio,Aspect ratio,continuous,0.0172,0.0062,0.0577,-0.2388,0.0183,0.2571
+FS1: Effort,desc_words,Description words,continuous,0.0113,0.0045,0.0174,-0.0181,0.0467,0.0648
+FS2: Generic Visuals,img_contrast,Contrast,continuous,0.0107,0.0029,0.0214,-0.0941,0.0112,0.1053
+FS1: Timing & Region,launch_weekend,Weekend launch,binary,0.0072,0.0068,0.011,-0.0041,0.013,0.0171

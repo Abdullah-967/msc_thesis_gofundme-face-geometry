@@ -1,0 +1,42 @@
+{
+  "campaign_id": "blind-jim-hodges-illegally-arrested",
+  "category": "Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        1238.4331969059062,
+        352.0972884266854,
+        1331.2498294596412,
+        465.3658739980085
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        368.46685210339444,
+        105.10884488921681,
+        470.72321407750553,
+        290.7434712422187
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 915,
+  "image_sha256": "a98cac4ebad3e7082c67922a54ff2d9d10713699b167cb26cd6050e5921d5740",
+  "image_type": "screenshot",
+  "image_width": 1620,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "video still with player controls; largest face in profile",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:39:12.518422+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 24,
+  "status": "reviewed"
+}

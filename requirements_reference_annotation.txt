@@ -1,0 +1,5 @@
+# Additional notebook UI packages; use the existing project environment.
+ipywidgets==8.1.9
+ipympl==0.10.0
+jupyterlab_widgets==3.0.17
+widgetsnbextension==4.0.16

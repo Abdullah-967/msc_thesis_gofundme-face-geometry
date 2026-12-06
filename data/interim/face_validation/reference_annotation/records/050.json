@@ -1,0 +1,33 @@
+{
+  "campaign_id": "emally-adame",
+  "category": "Medical",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        146.90914367142727,
+        0.06328244417073847,
+        573.3651634840862,
+        368.0
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 368,
+  "image_sha256": "5fdd6bac5e3435500f954a488aaa94c8a24eedcf9fa3b8625b88f996e79e84d9",
+  "image_type": "photo",
+  "image_width": 652,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "extreme close-up, face exceeds frame, dark",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:41:01.282708+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 50,
+  "status": "reviewed"
+}

@@ -1,0 +1,22 @@
+block,feature,display_label,term_type,oof_mean_abs_log_odds,oof_fold_sd_abs_log_odds,oof_sd_log_odds,curve_min_log_odds,curve_max_log_odds,curve_span_log_odds
+FS1: Goal,log_goal,Goal (log USD),continuous,1.032,0.0226,1.3413,-4.3836,6.3536,10.7372
+FS1: Category,category_primary,Category,categorical,0.7195,0.0246,0.8079,-1.2953,0.6846,1.9799
+Block T: Text,block_t_pca,Block T (BERT PCA-32 sum),linear_pca_sum,0.4721,0.0091,0.5788,-2.0032,1.8284,3.8316
+FS2: Generic Visuals,img_height,Image height (px),continuous,0.1664,0.0674,0.2288,-0.0547,0.5122,0.5669
+FS2: Generic Visuals,img_width,Image width (px),continuous,0.1591,0.0683,0.2138,-0.1938,0.0344,0.2282
+FS3: Face Geometry,face_none,No face (k = 0),binary,0.1427,0.029,0.1565,-0.2284,0.1037,0.3322
+FS3: Face Geometry,face_prominence_P,Face prominence P,continuous,0.1251,0.0498,0.2064,-0.7896,0.2032,0.9928
+FS1: Timing & Region,census_region,Census region,categorical,0.1081,0.0114,0.1307,-0.1841,0.211,0.3951
+FS3: Face Geometry,face_area_total_ratio,Face union area,continuous,0.0647,0.0316,0.1046,-0.1429,0.2721,0.415
+FS2: Generic Visuals,img_brightness,Brightness,continuous,0.0606,0.0171,0.0854,-0.17,0.3135,0.4835
+FS1: Effort,desc_words,Description words,continuous,0.0527,0.0124,0.0752,-0.0876,0.3157,0.4033
+FS2: Generic Visuals,img_sharpness,Sharpness,continuous,0.0454,0.0109,0.0574,-0.0705,0.1735,0.244
+FS2: Generic Visuals,img_saturation,Saturation,continuous,0.0426,0.0144,0.0649,-0.0437,0.2968,0.3405
+FS3: Face Geometry,face_count,Face count,continuous,0.0363,0.016,0.0711,-0.3006,0.0418,0.3424
+FS3: Face Geometry,face_largest_centeredness,Face centeredness,continuous,0.0358,0.0197,0.0551,-0.0746,0.1224,0.197
+FS2: Generic Visuals,img_colorfulness,Colorfulness,continuous,0.0298,0.0141,0.0425,-0.0993,0.0334,0.1327
+FS3: Face Geometry,face_multi,Multi-face (k ≥ 2),binary,0.0286,0.0154,0.0347,-0.0175,0.0413,0.0588
+FS2: Generic Visuals,img_aspect_ratio,Aspect ratio,continuous,0.017,0.007,0.0632,-0.168,0.0126,0.1806
+FS1: Effort,mean_word_length,Mean word length,continuous,0.0156,0.0056,0.025,-0.043,0.0286,0.0716
+FS2: Generic Visuals,img_contrast,Contrast,continuous,0.0134,0.0046,0.0227,-0.0865,0.0127,0.0991
+FS1: Timing & Region,launch_weekend,Weekend launch,binary,0.0082,0.0065,0.0118,-0.0054,0.0171,0.0225

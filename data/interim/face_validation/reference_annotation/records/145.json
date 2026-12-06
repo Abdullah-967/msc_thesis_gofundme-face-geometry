@@ -1,0 +1,33 @@
+{
+  "campaign_id": "phzfs-open-heart-surgery-recovery",
+  "category": "Medical",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        71.24275075374032,
+        3.658580650585293,
+        572.705656671137,
+        361.0
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 361,
+  "image_sha256": "34ab303f27e1a44a98d6230a092a6e8023ac373752daab0b797ccd3ef81dcb92",
+  "image_type": "photo",
+  "image_width": 640,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "extreme close-up with sunglasses exceeding frame",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:47:54.533005+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 145,
+  "status": "reviewed"
+}

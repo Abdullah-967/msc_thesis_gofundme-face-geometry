@@ -1,0 +1,3 @@
+column,description,source
+campaign_id,"Campaign key; the 14,563 ids of data/processed/fs1.csv",campaign_id
+sha256,SHA-256 of data/raw/cover_images_original/<campaign_id>_homepage.jpg as detected for this check,cover file

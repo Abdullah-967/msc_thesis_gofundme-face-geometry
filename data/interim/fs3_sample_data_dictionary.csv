@@ -1,0 +1,27 @@
+column,description,source
+campaign_id,Campaign key (join key for FS2/FS3 and fs1_audit.csv),campaign_id
+goal,Fundraising goal in USD (US only). Target threshold; not a model input,goal
+desc_chars,Characters in sanitized text_clean. Stored; not a model input,text_clean (text_sanitized.csv)
+log_goal,log1p(goal). The only goal model input,goal
+category_primary,Category of the kept row (sole category model input),category
+census_region,Census region from state_code (Northeast/Midwest/South/West),city
+launch_weekend,1 if launch_date is Saturday or Sunday (recorded clock),launch_date
+desc_words,Whitespace-separated words in sanitized text_clean,text_clean (text_sanitized.csv)
+mean_word_length,desc_chars / desc_words on sanitized text_clean; 0 if desc_words is 0,text_clean (text_sanitized.csv)
+img_width,Cover width in pixels after EXIF orientation transpose,cover image
+img_height,Cover height in pixels after EXIF orientation transpose,cover image
+img_aspect_ratio,img_width / img_height after EXIF orientation transpose,cover image
+img_brightness,"Mean luminance Y in [0, 1] (ITU-R BT.601)",cover image
+img_contrast,"SD of luminance Y in [0, 1]",cover image
+img_saturation,"Mean HSV saturation S in [0, 1]",cover image
+img_colorfulness,"Hasler and Suesstrunk (2003) opponent-color colorfulness on [0, 1] RGB",cover image
+img_sharpness,Variance of the grayscale Laplacian at longest-edge 512 px,cover image
+face_prominence_P,Clipped area of the largest kept box. 0 when no box passes the threshold,detector boxes
+face_present,1 when face_count > 0,detector boxes
+face_count,Number of boxes kept at the threshold recorded in the audit table,detector boxes
+face_area_total_ratio,Union of clipped kept boxes. 0 when none are kept,detector boxes
+face_largest_centeredness,"1 minus the largest kept box center's distance from (0.5, 0.5), divided by the center-to-corner distance. Missing when none are kept",detector boxes
+face_none,1 when face_count == 0,detector boxes
+face_one,1 when face_count == 1,detector boxes
+face_multi,1 when face_count >= 2,detector boxes
+goal_met_30d,TARGET: raised_30d >= goal,derived

@@ -1,0 +1,33 @@
+{
+  "campaign_id": "rent-is-due-drowning-in-medical-debt",
+  "category": "Financial Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": true,
+      "box_px": [
+        912.9542930528221,
+        104.60201749177679,
+        1365.1056493439396,
+        510.84262068256555
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 813,
+  "image_sha256": "0d91e37a70096bacc06d2029bae2e145626fdc2eee98721aea451beddb2dde56",
+  "image_type": "photo",
+  "image_width": 1440,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "N95-masked face behind wheel spokes",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:48:31.804251+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 158,
+  "status": "reviewed"
+}

@@ -1,0 +1,5 @@
+subset,n,component,mean_abs_log_odds,mean_log_odds,sd_log_odds,spearman_r_with_feature
+all_covers,14478,FS3: Total Face Terms,0.1684,-0.0001,0.1889,
+face_present,9956,face_prominence_P + face_area_total_ratio,0.1254,-0.0,0.1753,-0.684
+single_face,5659,face_prominence_P + face_area_total_ratio (P == union),0.1298,-0.0744,0.1845,-0.8546
+face_present,9956,face_largest_centeredness,0.0531,0.0002,0.0689,0.8102

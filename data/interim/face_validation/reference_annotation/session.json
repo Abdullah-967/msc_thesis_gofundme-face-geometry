@@ -1,0 +1,1572 @@
+{
+  "created_at": "2026-11-01T13:52:13.168451+00:00",
+  "dataset_sha256": "588f46d9d0e4f82cabd2527874f8c3c1c5365905882806b798a2a2cf4daabd00",
+  "items": [
+    {
+      "campaign_id": "2rtzwt-hurricane-ian-relief-for-kenny-and-laurie",
+      "category": "Emergency",
+      "image_height": 133,
+      "image_sha256": "2e40c0f16f2c93cf5c0a09817303d4c94a4a35563c60c89ff05a7e378a4f251f",
+      "image_width": 237,
+      "sample_idx": 0
+    },
+    {
+      "campaign_id": "3cc8jr-emmanuel-martinez",
+      "category": "Memorial",
+      "image_height": 661,
+      "image_sha256": "5b69cb05e8a747aee23e78736e84a987349fe83d2b22beafb7a2285f1dc679c2",
+      "image_width": 1170,
+      "sample_idx": 1
+    },
+    {
+      "campaign_id": "5k9weq-rent-payments-and-food",
+      "category": "Financial Emergency",
+      "image_height": 300,
+      "image_sha256": "f3b0ef578e4b601f7de408cf303d80abf32704af7c44084f20fa36eacb42d722",
+      "image_width": 530,
+      "sample_idx": 2
+    },
+    {
+      "campaign_id": "5m23h-funeral-expenses",
+      "category": "Memorial",
+      "image_height": 828,
+      "image_sha256": "c132d773b5aef30c1f4a0441f6a0b9f07367974a8c3368d3a36d2630820d4a70",
+      "image_width": 828,
+      "sample_idx": 3
+    },
+    {
+      "campaign_id": "75gda-help-me-keep-a-roof-over-my-head",
+      "category": "Financial Emergency",
+      "image_height": 410,
+      "image_sha256": "3d1b52af7e664ae6b9910bad4f33f15c557e69f610ef2eb801b023252f43d177",
+      "image_width": 727,
+      "sample_idx": 4
+    },
+    {
+      "campaign_id": "7n6y9-jerrys-funeral-arrangements",
+      "category": "Memorial",
+      "image_height": 1659,
+      "image_sha256": "2aa4cd73e04d94cf09f7f7947e0f7b009e2aff268b8e97664c4df9a1d8269b99",
+      "image_width": 2937,
+      "sample_idx": 5
+    },
+    {
+      "campaign_id": "8qbw6-please-help-to-save-my-life",
+      "category": "Animals",
+      "image_height": 519,
+      "image_sha256": "a90698816b5b4f2f4dff85af816c9247ffdc5fad7f12765c7e324d9f4463deeb",
+      "image_width": 920,
+      "sample_idx": 6
+    },
+    {
+      "campaign_id": "abandoned-pet-needs-surgery-to-find-forever-home",
+      "category": "Animals",
+      "image_height": 2277,
+      "image_sha256": "20ff466c25115ec8b14bee3e6d5a58c4d468e6dc88d3c00a2bf345e0f7d4a9f3",
+      "image_width": 4032,
+      "sample_idx": 7
+    },
+    {
+      "campaign_id": "abigail-denise-moore",
+      "category": "Memorial",
+      "image_height": 607,
+      "image_sha256": "8f85f4c3f890ca41ffa43cf282c7657b6efd9f4ecc23be97c62614b244179259",
+      "image_width": 1080,
+      "sample_idx": 8
+    },
+    {
+      "campaign_id": "adelaides-paw-amputation",
+      "category": "Animals",
+      "image_height": 1552,
+      "image_sha256": "648b3b88b8a9d2a9f70650824db896f8501bf44fa50af8c41d5f17fc3bd22aa8",
+      "image_width": 2748,
+      "sample_idx": 9
+    },
+    {
+      "campaign_id": "aj-and-ellies-story-two-senior-pugs",
+      "category": "Animals",
+      "image_height": 609,
+      "image_sha256": "653bc2c89e749a27a1bd8e3d08d81f8a5ea751d82db94a6e2b6c38e9f40dead9",
+      "image_width": 1078,
+      "sample_idx": 11
+    },
+    {
+      "campaign_id": "alessis-helmet-fundraiser",
+      "category": "Medical",
+      "image_height": 813,
+      "image_sha256": "3580dfd1dd5c4537044849a2630256c1ddc140c5240aa28be04fd38d88f7e121",
+      "image_width": 1440,
+      "sample_idx": 12
+    },
+    {
+      "campaign_id": "alyssa-miller-jaiden-moore",
+      "category": "Memorial",
+      "image_height": 450,
+      "image_sha256": "7e62803f74eddbf2e9dc8c4bfe9205bf09cec5b7c9577aeeae3c11fd760b0ec5",
+      "image_width": 800,
+      "sample_idx": 13
+    },
+    {
+      "campaign_id": "amara-strande-care-expenses",
+      "category": "Medical",
+      "image_height": 1708,
+      "image_sha256": "422f5f59d957e9cd7ce6d4d7a783d3542794d0743d651f7f548d87227a8eb109",
+      "image_width": 3024,
+      "sample_idx": 14
+    },
+    {
+      "campaign_id": "amy-pounds-family-rebuild",
+      "category": "Emergency",
+      "image_height": 423,
+      "image_sha256": "762d1240e9d810b27763be0c4e046578e9aafca7c53c8a86d1fe31b49511cac5",
+      "image_width": 750,
+      "sample_idx": 15
+    },
+    {
+      "campaign_id": "apl-leukemia-medical-costs",
+      "category": "Medical",
+      "image_height": 813,
+      "image_sha256": "6c57fabee4bff51906bb97558766fdda4a28dca211b50b83527162f9164055f9",
+      "image_width": 1440,
+      "sample_idx": 16
+    },
+    {
+      "campaign_id": "assistance-for-the-family-of-sol-neely",
+      "category": "Memorial",
+      "image_height": 769,
+      "image_sha256": "9deb427353240d0ee2a6134423fc47a3f0b43bb2778b81b67d99f3751ee15b2e",
+      "image_width": 1362,
+      "sample_idx": 17
+    },
+    {
+      "campaign_id": "audocia-hilda-munoz-benitez",
+      "category": "Memorial",
+      "image_height": 943,
+      "image_sha256": "5cae1f7f115670bb6112e3513809a99f141e4a2732eeb512fd89bdc74dcce8c9",
+      "image_width": 1670,
+      "sample_idx": 18
+    },
+    {
+      "campaign_id": "ayuda-economica-para-uno-de-nuestros-hermanos",
+      "category": "Financial Emergency",
+      "image_height": 337,
+      "image_sha256": "a998a4edef579bd250188a77c4406b2e931beca3518ab5dc0d4fe1dadb47784c",
+      "image_width": 597,
+      "sample_idx": 19
+    },
+    {
+      "campaign_id": "ayudemos-a-mara-gabriela-a-vencer-el-cancer",
+      "category": "Medical",
+      "image_height": 850,
+      "image_sha256": "588ce8d42b69b61b24923fa36e8ec9f831804648e6bf4036ba9984631195614e",
+      "image_width": 1512,
+      "sample_idx": 20
+    },
+    {
+      "campaign_id": "baby-shane-hendrix",
+      "category": "Memorial",
+      "image_height": 815,
+      "image_sha256": "847c74afda8eeb75e29e4c90b643d519ca34e330314ee26b8ea9610d1a88c473",
+      "image_width": 1443,
+      "sample_idx": 21
+    },
+    {
+      "campaign_id": "baloos-chemotherapy-and-treatment-for-lymphoma",
+      "category": "Medical",
+      "image_height": 320,
+      "image_sha256": "592d1c76df91951c6d5fed79af035e94f08584b63bcfbbb31c96a058938b8a74",
+      "image_width": 567,
+      "sample_idx": 22
+    },
+    {
+      "campaign_id": "beetles-emergency-surgery-bills",
+      "category": "Animals",
+      "image_height": 1464,
+      "image_sha256": "817dd00e43a1872a254558cec93f3443598656b8aa34e4790063ff542c9a44c7",
+      "image_width": 2592,
+      "sample_idx": 23
+    },
+    {
+      "campaign_id": "blind-jim-hodges-illegally-arrested",
+      "category": "Emergency",
+      "image_height": 915,
+      "image_sha256": "a98cac4ebad3e7082c67922a54ff2d9d10713699b167cb26cd6050e5921d5740",
+      "image_width": 1620,
+      "sample_idx": 24
+    },
+    {
+      "campaign_id": "braxton-johnson",
+      "category": "Memorial",
+      "image_height": 406,
+      "image_sha256": "458dd38dbff62c845ddb111e0152df5fadd8d0826382b808f132a01214190ca9",
+      "image_width": 720,
+      "sample_idx": 25
+    },
+    {
+      "campaign_id": "bre-frys-medical-expenses",
+      "category": "Medical",
+      "image_height": 725,
+      "image_sha256": "2074929df6cd0e20a215aacd6cc6e786947518d7b18413ad9f9031a88e40985c",
+      "image_width": 1284,
+      "sample_idx": 26
+    },
+    {
+      "campaign_id": "brendons-funeral",
+      "category": "Memorial",
+      "image_height": 770,
+      "image_sha256": "c20588f83c0724aa89651bdeaade517f5ec589deefb84e5a02860917be12c38a",
+      "image_width": 1364,
+      "sample_idx": 27
+    },
+    {
+      "campaign_id": "bryan-and-danielles-baby-fund",
+      "category": "Medical",
+      "image_height": 725,
+      "image_sha256": "bcb3e0953ad99d37f4823b81f3be89b5d20970bca773d0b0f0d3dde7c880082c",
+      "image_width": 1284,
+      "sample_idx": 28
+    },
+    {
+      "campaign_id": "burhan-mossa-spindary",
+      "category": "Memorial",
+      "image_height": 480,
+      "image_sha256": "b6a28f202d2fe86551f9b1f284f3cdd583dfe355defcf3efeca38a52d46a4c86",
+      "image_width": 850,
+      "sample_idx": 29
+    },
+    {
+      "campaign_id": "c7p9q-to-help-mom",
+      "category": "Emergency",
+      "image_height": 451,
+      "image_sha256": "7d05c65fe5df9047be5aef9cc5ef6361d012ccced8d2547977590b59f5cbd706",
+      "image_width": 800,
+      "sample_idx": 30
+    },
+    {
+      "campaign_id": "c8f3v7-tragic-house-fire-resulting-in-hospitalization",
+      "category": "Medical",
+      "image_height": 661,
+      "image_sha256": "6b6dbe8452449d7dbbb94a7aff68b3c8f24fc4f328cdbaaedffced414173bc95",
+      "image_width": 1170,
+      "sample_idx": 31
+    },
+    {
+      "campaign_id": "caitlyn-pollock",
+      "category": "Memorial",
+      "image_height": 649,
+      "image_sha256": "6b9b8c0e7e3a0d59bf8b5d300bb52fe1d604e78030f6c20e01e704a0903f229b",
+      "image_width": 1149,
+      "sample_idx": 32
+    },
+    {
+      "campaign_id": "cmk4p-save-pistachio",
+      "category": "Animals",
+      "image_height": 2277,
+      "image_sha256": "3f2bff8cfcd70767ca26e31e6cd6270c1c293ba55a9ac7ea2924243766e39ad0",
+      "image_width": 4032,
+      "sample_idx": 33
+    },
+    {
+      "campaign_id": "cover-surgery-and-medical-costs",
+      "category": "Medical",
+      "image_height": 2048,
+      "image_sha256": "7b2c0acd60bd0eed7a8324083e666a1f722ddb20162caf84d1de6f29589db4f9",
+      "image_width": 3642,
+      "sample_idx": 34
+    },
+    {
+      "campaign_id": "dan-duffy-and-family",
+      "category": "Emergency",
+      "image_height": 522,
+      "image_sha256": "3a0649c2e5b09a2ad775d9ee94c257e07d192ac658966b3339db8310ea646467",
+      "image_width": 923,
+      "sample_idx": 35
+    },
+    {
+      "campaign_id": "dean-bartell-basset-memorial",
+      "category": "Animals",
+      "image_height": 441,
+      "image_sha256": "6a247089b6bb0b6c5074228fcbd7c2faa151b2c60373b1e9519290acc37bedb2",
+      "image_width": 782,
+      "sample_idx": 36
+    },
+    {
+      "campaign_id": "debbie-poten",
+      "category": "Memorial",
+      "image_height": 406,
+      "image_sha256": "cfc8781466de4df614c1b0e2ed9c684754cef797ea0d79bdfa9f0c0778329e0d",
+      "image_width": 718,
+      "sample_idx": 37
+    },
+    {
+      "campaign_id": "desiray-aaliyah-johns",
+      "category": "Memorial",
+      "image_height": 635,
+      "image_sha256": "64a8d25d7f0c271305fe1844061f4efbb46372ed5f304ebb9e7deed95351bffa",
+      "image_width": 1124,
+      "sample_idx": 38
+    },
+    {
+      "campaign_id": "donate-for-aglaes-funeral-arrangements",
+      "category": "Memorial",
+      "image_height": 1355,
+      "image_sha256": "439ade304303dc970bddf9f263191d59f6254c386006631fed06e2f81826a5bb",
+      "image_width": 2400,
+      "sample_idx": 39
+    },
+    {
+      "campaign_id": "donate-to-get-pete-back-on-his-feet",
+      "category": "Medical",
+      "image_height": 914,
+      "image_sha256": "cc5a198e17bbcc00a46901accaf8df522765ddb3ae39fee7c7fb6427279e3db3",
+      "image_width": 1619,
+      "sample_idx": 40
+    },
+    {
+      "campaign_id": "donate-to-help-the-grossnickle-family",
+      "category": "Emergency",
+      "image_height": 719,
+      "image_sha256": "0e5e691d4f621a1d33dfd6254d86bbf7667264fe739240a5fd4c6450347da0e7",
+      "image_width": 1274,
+      "sample_idx": 41
+    },
+    {
+      "campaign_id": "donations-for-roni",
+      "category": "Financial Emergency",
+      "image_height": 723,
+      "image_sha256": "6d77fedc3e3cdffc1e1c0e2214e6adde0c8586749bdd32f27b03ef83d384c0ca",
+      "image_width": 1280,
+      "sample_idx": 42
+    },
+    {
+      "campaign_id": "doppios-medical-journey",
+      "category": "Animals",
+      "image_height": 847,
+      "image_sha256": "26601bf2c524e20085f7d5ca030fd600fc32c5ec2fad766a0f72969abb24477b",
+      "image_width": 1500,
+      "sample_idx": 43
+    },
+    {
+      "campaign_id": "dqe73k-wanda-stanford",
+      "category": "Memorial",
+      "image_height": 250,
+      "image_sha256": "8b8992d7ed8ccb2a41a8a3b921b98ac762c317666828f55aee2ccbdf8d852617",
+      "image_width": 444,
+      "sample_idx": 44
+    },
+    {
+      "campaign_id": "e74qp-emergency-rent-for-family",
+      "category": "Emergency",
+      "image_height": 451,
+      "image_sha256": "0ea32c8b26bc0d1f13d30a4c7fc997482fa7902cf480686416199a3cf93db336",
+      "image_width": 800,
+      "sample_idx": 45
+    },
+    {
+      "campaign_id": "e8jtf-funeral-expenses",
+      "category": "Memorial",
+      "image_height": 539,
+      "image_sha256": "a66c43c8f9c9fbb0e17c7c9d7ce447d23395829b12c7d00df910dac28855a06b",
+      "image_width": 955,
+      "sample_idx": 46
+    },
+    {
+      "campaign_id": "eccfxq-stephanies-cancer-battle",
+      "category": "Medical",
+      "image_height": 1961,
+      "image_sha256": "187152faaf9a6a3d23d64fb4f22b4116d7ed91db614fd57df86ed54bc30498e3",
+      "image_width": 3471,
+      "sample_idx": 47
+    },
+    {
+      "campaign_id": "eleanors-dental-and-reconstruction",
+      "category": "Medical",
+      "image_height": 1157,
+      "image_sha256": "300bdbaf3fd4e82f23acb1d96ee104fb5a6296ec0613ade6f0a3ef268990f51c",
+      "image_width": 2048,
+      "sample_idx": 48
+    },
+    {
+      "campaign_id": "elijah-southwicks-final-arrangements",
+      "category": "Memorial",
+      "image_height": 610,
+      "image_sha256": "48a0ff664e9ca58365b4dd4d00d991639a95f711a0d07946695957c5f1751c89",
+      "image_width": 1080,
+      "sample_idx": 49
+    },
+    {
+      "campaign_id": "emally-adame",
+      "category": "Medical",
+      "image_height": 368,
+      "image_sha256": "5fdd6bac5e3435500f954a488aaa94c8a24eedcf9fa3b8625b88f996e79e84d9",
+      "image_width": 652,
+      "sample_idx": 50
+    },
+    {
+      "campaign_id": "emiliano-garcia-rodriguez",
+      "category": "Memorial",
+      "image_height": 406,
+      "image_sha256": "d11f26fc65f6a00bb25b119d25fbd7a8461c059c6e5a83fa586a4ffef14e9eea",
+      "image_width": 720,
+      "sample_idx": 51
+    },
+    {
+      "campaign_id": "erichs-tragic-car-accident",
+      "category": "Medical",
+      "image_height": 1708,
+      "image_sha256": "49e08c38020536753ccd7af96c7bd7482a74a4149072b3d5265b81bce0814e77",
+      "image_width": 3024,
+      "sample_idx": 52
+    },
+    {
+      "campaign_id": "family-funeral-costs-for-harley-tousant",
+      "category": "Memorial",
+      "image_height": 725,
+      "image_sha256": "8d79cd961e7188bee07eba8b448b2dd78261f5a80e98a6aa752552575d738192",
+      "image_width": 1284,
+      "sample_idx": 53
+    },
+    {
+      "campaign_id": "family-of-6-fear-of-eviction",
+      "category": "Financial Emergency",
+      "image_height": 406,
+      "image_sha256": "b10100cc47e96bd44dae2d42ea6c0e8917e2813da51ccf5cc00e07815472b704",
+      "image_width": 720,
+      "sample_idx": 54
+    },
+    {
+      "campaign_id": "financial-assistance-during-hospitalization",
+      "category": "Financial Emergency",
+      "image_height": 1308,
+      "image_sha256": "418d7950a47a8909c3663fdfe52fa3cd3765f2628a08cbdb4dc3c53491254adf",
+      "image_width": 2316,
+      "sample_idx": 55
+    },
+    {
+      "campaign_id": "find-funeral-and-barrel",
+      "category": "Memorial",
+      "image_height": 660,
+      "image_sha256": "e3de2f5efaccd75250ee9e9feb331bd42ab18746fccc4ee668d42e508c65d575",
+      "image_width": 1169,
+      "sample_idx": 56
+    },
+    {
+      "campaign_id": "fionas-polyp-removal-surgery",
+      "category": "Animals",
+      "image_height": 1708,
+      "image_sha256": "8cf2d7e2dfdb871e6cec7118813b14a1f0d336ad63d1bc58c8743aa1a17c5c1e",
+      "image_width": 3023,
+      "sample_idx": 57
+    },
+    {
+      "campaign_id": "fire-recovery-fund-for-brynn-ari-and-coco",
+      "category": "Emergency",
+      "image_height": 1157,
+      "image_sha256": "4eb1b31987ac33fb624e2ee57b9bc511dab97dfe86a0fc732e450932251b1b2e",
+      "image_width": 2048,
+      "sample_idx": 58
+    },
+    {
+      "campaign_id": "for-funeral-expenses-etc",
+      "category": "Memorial",
+      "image_height": 725,
+      "image_sha256": "8ef2124d9056619c492322e3733e3396d25ec64acd84b8e36bfd1ded59e99198",
+      "image_width": 1284,
+      "sample_idx": 59
+    },
+    {
+      "campaign_id": "found-the-perfect-new-home-but-need-to-secure-it",
+      "category": "Financial Emergency",
+      "image_height": 1627,
+      "image_sha256": "f8764f2a8facda383bf137168b8c91932537a440246510b3566fda82d453e8f0",
+      "image_width": 2880,
+      "sample_idx": 60
+    },
+    {
+      "campaign_id": "fp34r-please-find-it-in-your-heart-to-help",
+      "category": "Memorial",
+      "image_height": 235,
+      "image_sha256": "be02727575b555de1def326b4f2ae3b9860772b4aa95f0617f62b351628b03b1",
+      "image_width": 416,
+      "sample_idx": 61
+    },
+    {
+      "campaign_id": "fsrft-help-miguel",
+      "category": "Medical",
+      "image_height": 383,
+      "image_sha256": "74afdfedc3c34858f981820b2cc8adb1d687ce35e3c3a0e4a6d15339b08c159c",
+      "image_width": 678,
+      "sample_idx": 62
+    },
+    {
+      "campaign_id": "funeral-and-arrangements-for-jeffrey-lynn-hall",
+      "category": "Memorial",
+      "image_height": 406,
+      "image_sha256": "d979942609e99eeb2b14c4848a4b71c82cabfc92199b48a0a147149d6e8e5c9d",
+      "image_width": 720,
+      "sample_idx": 63
+    },
+    {
+      "campaign_id": "funeral-expenses-for-dennis-de-guzman",
+      "category": "Memorial",
+      "image_height": 635,
+      "image_sha256": "33e38b864e5c366eef1300eeb85137c25d2d769fdf863a5e07cf60cb2227f610",
+      "image_width": 1125,
+      "sample_idx": 64
+    },
+    {
+      "campaign_id": "funeral-expenses-for-jennifer-michelle-cox",
+      "category": "Emergency",
+      "image_height": 406,
+      "image_sha256": "5222bd9e5205dba1f944f7845f4010686381338426a051d57b039fce55f5bf42",
+      "image_width": 720,
+      "sample_idx": 65
+    },
+    {
+      "campaign_id": "funeral-expenses-for-my-mom-patricia-briones",
+      "category": "Memorial",
+      "image_height": 197,
+      "image_sha256": "e4e27054216cd5351e0bc9a06ad076403e4793411cc810019d6fa92c4f05faf3",
+      "image_width": 350,
+      "sample_idx": 66
+    },
+    {
+      "campaign_id": "ginas-arrangements",
+      "category": "Memorial",
+      "image_height": 1333,
+      "image_sha256": "d5e4975dfe6890018453bcf712e9362445dfca8998d128fa56946f46d5ff8677",
+      "image_width": 2360,
+      "sample_idx": 67
+    },
+    {
+      "campaign_id": "hansen-family-needs-help",
+      "category": "Medical",
+      "image_height": 1708,
+      "image_sha256": "b41228ad8d660c6f6a54251422af6e0afc18a497705cac45dc700a80a716d570",
+      "image_width": 3024,
+      "sample_idx": 68
+    },
+    {
+      "campaign_id": "healing-hope-for-jim",
+      "category": "Medical",
+      "image_height": 116,
+      "image_sha256": "80534ee867b5781c7de57a75ceb94b678c40b5d09c48b4765ab889601b852d2a",
+      "image_width": 207,
+      "sample_idx": 69
+    },
+    {
+      "campaign_id": "help-bring-dan-back-home-and-lay-him-to-rest",
+      "category": "Memorial",
+      "image_height": 661,
+      "image_sha256": "e557e82b6a1b3f390da24c4ae4f9951de3aa5d01eee2e454dbd0bbfcbdd988b7",
+      "image_width": 1170,
+      "sample_idx": 70
+    },
+    {
+      "campaign_id": "help-brittany-kick-cancers-ass",
+      "category": "Medical",
+      "image_height": 328,
+      "image_sha256": "5932ddf79aa793ab2da8bd2e1304e3d3ce519b42ab0bf8dcf3133515cc4a8cdb",
+      "image_width": 582,
+      "sample_idx": 71
+    },
+    {
+      "campaign_id": "help-brother-mahmouds-body-transport-to-algeria",
+      "category": "Memorial",
+      "image_height": 826,
+      "image_sha256": "4a84d477505a2b289adbac25dcc2ca2f84b54c770bcf55ef1b768e59d6afa102",
+      "image_width": 998,
+      "sample_idx": 72
+    },
+    {
+      "campaign_id": "help-chris-with-medical-bills-financial-burden",
+      "category": "Medical",
+      "image_height": 725,
+      "image_sha256": "93428b2f6e2de703424413feb8c6990f4ef7df326f0aa65dcdadb2aa3c4e03d6",
+      "image_width": 1284,
+      "sample_idx": 73
+    },
+    {
+      "campaign_id": "help-families-survive-winter-in-ukraine",
+      "category": "Emergency",
+      "image_height": 361,
+      "image_sha256": "683e37f5736ba8eaf8270d8b48ad7df319f4a019fe9c8381e91c0543038f56f1",
+      "image_width": 638,
+      "sample_idx": 74
+    },
+    {
+      "campaign_id": "help-for-brian-smock",
+      "category": "Medical",
+      "image_height": 255,
+      "image_sha256": "a24b4a70ce5b01aa9629e5496a691f248f5e91fc955812bf15796aaa47b8f452",
+      "image_width": 452,
+      "sample_idx": 75
+    },
+    {
+      "campaign_id": "help-for-nil",
+      "category": "Animals",
+      "image_height": 325,
+      "image_sha256": "cc06e7017a84d64d6da75507a5e8125aeacd29295061c157a1d3dda3c01cbd22",
+      "image_width": 576,
+      "sample_idx": 76
+    },
+    {
+      "campaign_id": "help-lariann-on-her-road-to-recovery",
+      "category": "Financial Emergency",
+      "image_height": 430,
+      "image_sha256": "cc93dcd9e37a8b9e0b732d71f489c55842c18f7cbd727a7d1cbc1884b10f04c4",
+      "image_width": 762,
+      "sample_idx": 77
+    },
+    {
+      "campaign_id": "help-me-feed-kitties",
+      "category": "Animals",
+      "image_height": 860,
+      "image_sha256": "9b45176cea85960c2f436797f07bfeb39c58d168779608e228a88bffc409af5d",
+      "image_width": 1523,
+      "sample_idx": 78
+    },
+    {
+      "campaign_id": "help-me-save-baruchas-mothers-life",
+      "category": "Emergency",
+      "image_height": 294,
+      "image_sha256": "ff0749d78533ea79789c683f5b72e140aeaca03caf370f2aed385ba0bbe7fb50",
+      "image_width": 521,
+      "sample_idx": 79
+    },
+    {
+      "campaign_id": "help-me-save-two-elderly-cancer-survivors",
+      "category": "Emergency",
+      "image_height": 578,
+      "image_sha256": "4cbb443728ac995645f8a163e3d53eef7591d2340feb2fb5288ac0196ce53b80",
+      "image_width": 1024,
+      "sample_idx": 80
+    },
+    {
+      "campaign_id": "help-percy-get-his-surgeries",
+      "category": "Animals",
+      "image_height": 2277,
+      "image_sha256": "607b6d9b969575715b3c06ecc907a81422d51862731a6c4e0e8a0490a7df2af5",
+      "image_width": 4032,
+      "sample_idx": 81
+    },
+    {
+      "campaign_id": "help-rebekah-and-her-family-for-christmas",
+      "category": "Financial Emergency",
+      "image_height": 406,
+      "image_sha256": "f5ac7f9b0f22df2ddff81e83ef79645a7efa2076bb8bffe3b758068fa170a6cd",
+      "image_width": 720,
+      "sample_idx": 82
+    },
+    {
+      "campaign_id": "help-rescued-kitty-get-cancer-treatment",
+      "category": "Animals",
+      "image_height": 681,
+      "image_sha256": "992c78709bc0b0a4655e7d4bdf2ec45cfa72ffbcf07412e4015fde2f178a2574",
+      "image_width": 1206,
+      "sample_idx": 83
+    },
+    {
+      "campaign_id": "help-save-cheddars-life",
+      "category": "Animals",
+      "image_height": 1331,
+      "image_sha256": "20c42f3ae6d7e6eca48a2ce53c86ff09426face3fc34f155ac6f8d2bf91ee1fb",
+      "image_width": 2355,
+      "sample_idx": 84
+    },
+    {
+      "campaign_id": "help-save-kypo",
+      "category": "Animals",
+      "image_height": 566,
+      "image_sha256": "56f0116c5f43e88e75ae44b86cd46a48916ef55f447d69f5ea6ca24dbe7fa37f",
+      "image_width": 1007,
+      "sample_idx": 85
+    },
+    {
+      "campaign_id": "help-save-my-dogs-leg-and-life",
+      "category": "Animals",
+      "image_height": 1700,
+      "image_sha256": "ef3c3c9e73d956eac879eacb35e4bb6d0fd3768f4fbe16515e87b50c0351180a",
+      "image_width": 3024,
+      "sample_idx": 86
+    },
+    {
+      "campaign_id": "help-senia-smile-ms-has-ravished-her-teeth",
+      "category": "Medical",
+      "image_height": 725,
+      "image_sha256": "7d55e71c17c8ac08afc557b10e5b54fe3fb76d9e7e5d9119601916b17ac39555",
+      "image_width": 1284,
+      "sample_idx": 87
+    },
+    {
+      "campaign_id": "help-support-carrie-during-her-chemo-treatments",
+      "category": "Medical",
+      "image_height": 1708,
+      "image_sha256": "5a97e502cfb525c053ff1a2a05273a018c9238c8fd46426b3d20fefcde628264",
+      "image_width": 3024,
+      "sample_idx": 88
+    },
+    {
+      "campaign_id": "help-support-julia-baby-caleb",
+      "category": "Medical",
+      "image_height": 433,
+      "image_sha256": "df32255eb58b1a5928d880a1d230e3aa4b1295162fbf242fe8c777a57e490c2e",
+      "image_width": 768,
+      "sample_idx": 89
+    },
+    {
+      "campaign_id": "help-tenats-who-lost-it-all",
+      "category": "Emergency",
+      "image_height": 650,
+      "image_sha256": "bf719c4efc64bb8442abc8085da1de08ac36642b2677acdfdadc36e364fde1d9",
+      "image_width": 1152,
+      "sample_idx": 90
+    },
+    {
+      "campaign_id": "help-the-beloved-mazariego-family",
+      "category": "Medical",
+      "image_height": 1433,
+      "image_sha256": "c7da98c80fd715406130abfe7fd788c39ea61556ffcc478eb09df02f2599065b",
+      "image_width": 2537,
+      "sample_idx": 91
+    },
+    {
+      "campaign_id": "help-the-ernst-family-with-medical-bills",
+      "category": "Medical",
+      "image_height": 661,
+      "image_sha256": "91c49ddf87420671b1f8d49d0c0ad52856c49ff308d1fff843005c9e646488dd",
+      "image_width": 1170,
+      "sample_idx": 92
+    },
+    {
+      "campaign_id": "help-us-give-chris-allen-a-memorial",
+      "category": "Memorial",
+      "image_height": 2160,
+      "image_sha256": "9a16a5508ad87a1bae7123ac54c28f754e9b972bd32d52a85d35a2cd5237a077",
+      "image_width": 3823,
+      "sample_idx": 93
+    },
+    {
+      "campaign_id": "help-with-unexpected-circumstances",
+      "category": "Memorial",
+      "image_height": 542,
+      "image_sha256": "4d85c74852f15afdc7ddd1fd749381ec430a46ec5b2fa9c3c6f356024b45ef70",
+      "image_width": 960,
+      "sample_idx": 94
+    },
+    {
+      "campaign_id": "hghn9-everests-road-to-recovery",
+      "category": "Animals",
+      "image_height": 1708,
+      "image_sha256": "42378c4b7326b82910484ff62bd505da21e9a9fd9b59e43bace22a47b7b4519c",
+      "image_width": 3024,
+      "sample_idx": 95
+    },
+    {
+      "campaign_id": "honoring-john-vistante",
+      "category": "Memorial",
+      "image_height": 151,
+      "image_sha256": "b54d2268d2d84c6aa136d6e8b82e0890aac342f722fe0dccc3742ff59325a2ef",
+      "image_width": 270,
+      "sample_idx": 96
+    },
+    {
+      "campaign_id": "hy5czr-jenna-and-her-family",
+      "category": "Memorial",
+      "image_height": 542,
+      "image_sha256": "31abb4981f6d1f14d53709333dc30fb727b6af052fedac1774d5aef527ee514f",
+      "image_width": 960,
+      "sample_idx": 97
+    },
+    {
+      "campaign_id": "igors-dental-extractions-and-mass-removal-surgery",
+      "category": "Animals",
+      "image_height": 1688,
+      "image_sha256": "568eee83c25935ea3c88caf8736972b31221f6b0c1312764f3684f61c47b694d",
+      "image_width": 2988,
+      "sample_idx": 98
+    },
+    {
+      "campaign_id": "ila-quinns-hospital-and-memorial-fund",
+      "category": "Medical",
+      "image_height": 1708,
+      "image_sha256": "fd04174f735ccf1ebec6354525f6f2ef122fe9e5f62609f56e8cada2956f3e0f",
+      "image_width": 3024,
+      "sample_idx": 99
+    },
+    {
+      "campaign_id": "im-looking-for-financial-assistance",
+      "category": "Financial Emergency",
+      "image_height": 1125,
+      "image_sha256": "b2eda7e25a0a32f5eaeb137b9e942311827c49565db080689ff8fdb4ad8323fd",
+      "image_width": 1991,
+      "sample_idx": 100
+    },
+    {
+      "campaign_id": "in-a-beautiful-memory-of-conchita-minchaca",
+      "category": "Memorial",
+      "image_height": 1070,
+      "image_sha256": "40c238a9b846abe10584144d89caa90a02c30c0a603b1c4e2e4a02a0e03c906e",
+      "image_width": 1893,
+      "sample_idx": 101
+    },
+    {
+      "campaign_id": "in-lovof-amanda-davies",
+      "category": "Medical",
+      "image_height": 1110,
+      "image_sha256": "e5f64154b9ac0d6da6ecbb88057f5e90351f3c32fdf543aad4a0d3cf6d98b27e",
+      "image_width": 1975,
+      "sample_idx": 102
+    },
+    {
+      "campaign_id": "in-memory-of-brittany",
+      "category": "Memorial",
+      "image_height": 610,
+      "image_sha256": "dd7b6b1477b2a2c2982fd01d2edc8d9974ec291440eff02667571dc3abc17c2e",
+      "image_width": 1080,
+      "sample_idx": 103
+    },
+    {
+      "campaign_id": "in-memory-of-stacey-thomas",
+      "category": "Memorial",
+      "image_height": 578,
+      "image_sha256": "992951a72d9782b794d85eaab41c86c0ebfa42d2248185f73348219680bca988",
+      "image_width": 1024,
+      "sample_idx": 104
+    },
+    {
+      "campaign_id": "in-memory-of-winston-smith",
+      "category": "Memorial",
+      "image_height": 661,
+      "image_sha256": "16f3afac6797e1888d40b48028cb8993b0ae97e381538c8808f4589536eb7eb2",
+      "image_width": 1170,
+      "sample_idx": 105
+    },
+    {
+      "campaign_id": "in-the-memory-of-giovanny-calzada",
+      "category": "Memorial",
+      "image_height": 725,
+      "image_sha256": "b659359d2246efb1bc1c8582e599c84b82e735bf51b7bb41c65f900e1e981b11",
+      "image_width": 1284,
+      "sample_idx": 106
+    },
+    {
+      "campaign_id": "its-not-a-tumoroh-waityes-it-is",
+      "category": "Medical",
+      "image_height": 541,
+      "image_sha256": "2d9a8b8732af9c09891f0bf9fab07b5e30f7d318e6c716644c64d2a327414e7f",
+      "image_width": 959,
+      "sample_idx": 108
+    },
+    {
+      "campaign_id": "j68u4n-elijahs-memorial-fund",
+      "category": "Memorial",
+      "image_height": 294,
+      "image_sha256": "733c6d139e02323e2eac1e490f5a6fdb210da0ec60dd6cbf4e2f77445d28890f",
+      "image_width": 521,
+      "sample_idx": 109
+    },
+    {
+      "campaign_id": "jamal-funeral-expenses",
+      "category": "Memorial",
+      "image_height": 701,
+      "image_sha256": "4c6591624d7911ca9474e2a56a3c4ae400752333f6ca3720e6562fe55257a4ba",
+      "image_width": 1242,
+      "sample_idx": 110
+    },
+    {
+      "campaign_id": "jamis-cremation-and-memorial",
+      "category": "Memorial",
+      "image_height": 701,
+      "image_sha256": "71d163a2248b4d1d012d691579684e958853398a83808dac02e91832ead1e97a",
+      "image_width": 1242,
+      "sample_idx": 111
+    },
+    {
+      "campaign_id": "jd8s2p-save-doogie",
+      "category": "Animals",
+      "image_height": 892,
+      "image_sha256": "49000f68b49a9f50927fd2aeec80caf7219a0aaf8a77f189e27bd4844bff7a16",
+      "image_width": 1580,
+      "sample_idx": 112
+    },
+    {
+      "campaign_id": "jennifer-lanters-funeral-service-fundraiser",
+      "category": "Memorial",
+      "image_height": 542,
+      "image_sha256": "218f8aa7f12d8f8084e614763f2a7b5cceac05cc34691e4517058d4214c65cb7",
+      "image_width": 959,
+      "sample_idx": 113
+    },
+    {
+      "campaign_id": "john-and-jenae-help-a-hand-fund",
+      "category": "Emergency",
+      "image_height": 406,
+      "image_sha256": "ca4161f9b5fb70d49d84a9fb86a9dcdc0b361226c521776c22f94b7b3a4c08d7",
+      "image_width": 720,
+      "sample_idx": 114
+    },
+    {
+      "campaign_id": "kanika-and-miracle-homegoing-services",
+      "category": "Memorial",
+      "image_height": 1536,
+      "image_sha256": "d94b3d893418fadd2a152243b17bbbcd632248001703efdfc3a3e332cdaf6c7a",
+      "image_width": 2048,
+      "sample_idx": 115
+    },
+    {
+      "campaign_id": "kdu42e-housing-stability",
+      "category": "Financial Emergency",
+      "image_height": 558,
+      "image_sha256": "2534a158bd030b3c7e45f1905b860fbe981bfdc8cbc2ac0f6ce20ae5b4621636",
+      "image_width": 987,
+      "sample_idx": 116
+    },
+    {
+      "campaign_id": "kt33be-sadies-surgery",
+      "category": "Animals",
+      "image_height": 849,
+      "image_sha256": "8b2ef079341bff496444a41afa60d982ff7f10e2f003872a092c47fd389b07bc",
+      "image_width": 1503,
+      "sample_idx": 118
+    },
+    {
+      "campaign_id": "loss-of-reno-home-in-fire",
+      "category": "Emergency",
+      "image_height": 361,
+      "image_sha256": "f5a258484626e78c4b1f0060ad75e760abdcc9d1eb15e5e20299e1b2720709ea",
+      "image_width": 640,
+      "sample_idx": 119
+    },
+    {
+      "campaign_id": "loving-memory-of-my-mother-teodiosa-tobon",
+      "category": "Memorial",
+      "image_height": 210,
+      "image_sha256": "6faab3e03dac0a5f46ce920e31f2746f03fef3afff27903bf061b221f3773b48",
+      "image_width": 372,
+      "sample_idx": 121
+    },
+    {
+      "campaign_id": "madison-and-mr-wiggles-need-our-help",
+      "category": "Emergency",
+      "image_height": 533,
+      "image_sha256": "cf3b14c754d9f75ccfd379c79411722f677b46382c7085b456b0ae3a08e24d26",
+      "image_width": 800,
+      "sample_idx": 122
+    },
+    {
+      "campaign_id": "malacie-patterson",
+      "category": "Memorial",
+      "image_height": 610,
+      "image_sha256": "d9e43d7f230f9c47f22b8b89689724dd241bd37a7446e7246f249c9432763f16",
+      "image_width": 1080,
+      "sample_idx": 123
+    },
+    {
+      "campaign_id": "mallory-leithauser",
+      "category": "Memorial",
+      "image_height": 701,
+      "image_sha256": "bb6a96372a81955c7ceda19135bb594013218384b133416191ffa803cb990e0e",
+      "image_width": 1242,
+      "sample_idx": 124
+    },
+    {
+      "campaign_id": "marisas",
+      "category": "Memorial",
+      "image_height": 610,
+      "image_sha256": "1d2f2c12664ee81527b987e6bb0b96b9bb7a89bf6bef50d1cb13dfea7949a06c",
+      "image_width": 1080,
+      "sample_idx": 125
+    },
+    {
+      "campaign_id": "miracle-twin-babies-and-family-in-need",
+      "category": "Emergency",
+      "image_height": 661,
+      "image_sha256": "2400631720bd552d121274937fa07732a95285babf8f18c50879ec3676f580ab",
+      "image_width": 1170,
+      "sample_idx": 127
+    },
+    {
+      "campaign_id": "mom-and-child-in-tallahassee",
+      "category": "Emergency",
+      "image_height": 514,
+      "image_sha256": "c77fd521e06a739eb2bc22aff119e7a2cad83d1af8af921d3ce671b88f7e54ea",
+      "image_width": 910,
+      "sample_idx": 128
+    },
+    {
+      "campaign_id": "mxxxt6-marcos-funeral-expenses",
+      "category": "Memorial",
+      "image_height": 1708,
+      "image_sha256": "79477fa753280cf0310c7d6d9dfd1a4e95229dd49796dae3d39a640886ae5866",
+      "image_width": 3024,
+      "sample_idx": 129
+    },
+    {
+      "campaign_id": "my-cat-kiwis-medical-bills",
+      "category": "Animals",
+      "image_height": 1959,
+      "image_sha256": "ef06e3c11575e7f7301ba5ccd2f3e821d4f9f1c2a477f8a0bed077bbb4588321",
+      "image_width": 3469,
+      "sample_idx": 130
+    },
+    {
+      "campaign_id": "my-family-recover-from-a-home-fire",
+      "category": "Emergency",
+      "image_height": 1708,
+      "image_sha256": "d6316ae000ed1e38e11e9dbb3f0bc5018bbd8d48a94f8ced68a2e2e44390396c",
+      "image_width": 3024,
+      "sample_idx": 131
+    },
+    {
+      "campaign_id": "my-friend-pegi-and-her-family",
+      "category": "Medical",
+      "image_height": 1129,
+      "image_sha256": "670b2af5cf5ff6851a2eab5c1eaba3c9d3f3ac5e58d880d3cc19fb2ce56c4576",
+      "image_width": 2000,
+      "sample_idx": 132
+    },
+    {
+      "campaign_id": "my-kitty-baby-needs-surgery",
+      "category": "Animals",
+      "image_height": 423,
+      "image_sha256": "4e882c13b8b5d721651a589e6ff1bb60b5a16e7aca707beeb81e721a7e4a23a2",
+      "image_width": 750,
+      "sample_idx": 133
+    },
+    {
+      "campaign_id": "my-mom-during-open-heart-surgery",
+      "category": "Financial Emergency",
+      "image_height": 258,
+      "image_sha256": "7eb9d8315d5a9645a350d135e6b76a92b9eea804066d7e5edb36ece3194de4f6",
+      "image_width": 457,
+      "sample_idx": 134
+    },
+    {
+      "campaign_id": "my-precious-angel-gavin-hayes",
+      "category": "Memorial",
+      "image_height": 610,
+      "image_sha256": "e929141a353a14020cd2bf5e48e2095663bdd6d5c85816e99b09aacc22f57877",
+      "image_width": 1080,
+      "sample_idx": 135
+    },
+    {
+      "campaign_id": "nate-and-becky-evens-house-fire",
+      "category": "Emergency",
+      "image_height": 1908,
+      "image_sha256": "d3070e5f4e29a5d065ceb1be8418eeef0a3bdea13c90fe3530f636badbc5409c",
+      "image_width": 3377,
+      "sample_idx": 136
+    },
+    {
+      "campaign_id": "needing-your-help-in-this-unexpected-time-of-need",
+      "category": "Medical",
+      "image_height": 260,
+      "image_sha256": "2711cc4ff745d395f58bae2562621b3d7aed3cbb22af1c1a3a389a8481f4fe1a",
+      "image_width": 461,
+      "sample_idx": 137
+    },
+    {
+      "campaign_id": "nolans-heart-journey",
+      "category": "Medical",
+      "image_height": 813,
+      "image_sha256": "a7d9fa389bdd3b957781698c052eeb7cac58837891c21b737cec6b8386d66c3b",
+      "image_width": 1440,
+      "sample_idx": 138
+    },
+    {
+      "campaign_id": "nora-necesita-de-nuestra-ayuda",
+      "category": "Emergency",
+      "image_height": 259,
+      "image_sha256": "f6723c5f50163311ff0315c8124018e1523583276fd1b0ee9ea903b5eeeb5c3f",
+      "image_width": 459,
+      "sample_idx": 139
+    },
+    {
+      "campaign_id": "our-dear-friend-lindsey-miller",
+      "category": "Medical",
+      "image_height": 661,
+      "image_sha256": "eb7390d204907b952ec88063566b59abefce89e5a4c3ddcfb75fd73f55e117dd",
+      "image_width": 1170,
+      "sample_idx": 140
+    },
+    {
+      "campaign_id": "p8dvu-help-us-save-chewy",
+      "category": "Animals",
+      "image_height": 1708,
+      "image_sha256": "8181ffd4999ae0090b7b1623d89fcb8bfba55018eacf972792e5e6a82a1b0bf0",
+      "image_width": 3024,
+      "sample_idx": 141
+    },
+    {
+      "campaign_id": "paula-from-solera-clubhouse",
+      "category": "Medical",
+      "image_height": 451,
+      "image_sha256": "ccd90e9d24daa648442a1dadf0fae7e9401bb39c2ad5d5f9a89f70f643146fd7",
+      "image_width": 800,
+      "sample_idx": 142
+    },
+    {
+      "campaign_id": "paying-tribute-to-helyn-dominatto",
+      "category": "Memorial",
+      "image_height": 271,
+      "image_sha256": "cfcee8671336cd333f589da2362dc69d2a866df9f999cc224b89e332aa5c8bac",
+      "image_width": 480,
+      "sample_idx": 143
+    },
+    {
+      "campaign_id": "peter-pete-grunwald",
+      "category": "Memorial",
+      "image_height": 502,
+      "image_sha256": "63b6ea633a0df7e82b7aef3cb8eb3bfc9c1accf385b14230c0a963d16b8203cb",
+      "image_width": 888,
+      "sample_idx": 144
+    },
+    {
+      "campaign_id": "phzfs-open-heart-surgery-recovery",
+      "category": "Medical",
+      "image_height": 361,
+      "image_sha256": "34ab303f27e1a44a98d6230a092a6e8023ac373752daab0b797ccd3ef81dcb92",
+      "image_width": 640,
+      "sample_idx": 145
+    },
+    {
+      "campaign_id": "please-help-buddy-get-treatment",
+      "category": "Animals",
+      "image_height": 404,
+      "image_sha256": "ccfec5573957ceea20a2f0b766901d1ce7ff7c8f8a5ccf6839827ecb4953506c",
+      "image_width": 720,
+      "sample_idx": 146
+    },
+    {
+      "campaign_id": "please-help-mark-lungwitz",
+      "category": "Medical",
+      "image_height": 610,
+      "image_sha256": "08ead5872bd5cbe44cdac0c2fb6c3b83e6f59d8cd3954f34d518c238a2d9a038",
+      "image_width": 1080,
+      "sample_idx": 147
+    },
+    {
+      "campaign_id": "please-help-poor-junior",
+      "category": "Animals",
+      "image_height": 610,
+      "image_sha256": "c05b7006527ec4abd8791dbf95d7adfe685246d637d0d15746891cb65e48a7e1",
+      "image_width": 1080,
+      "sample_idx": 148
+    },
+    {
+      "campaign_id": "prevent-tyler-from-going-homeless",
+      "category": "Emergency",
+      "image_height": 297,
+      "image_sha256": "2342eb64a3f548359c96cf208c7d4c304e5746f20a049d0ce744c231b191d794",
+      "image_width": 526,
+      "sample_idx": 149
+    },
+    {
+      "campaign_id": "pu-surgery-for-irn",
+      "category": "Animals",
+      "image_height": 1735,
+      "image_sha256": "bdab7bfef7511fe4538fbc4a992e4f73cba6a3331bba0d95d0af2e7d4958fa1b",
+      "image_width": 3072,
+      "sample_idx": 150
+    },
+    {
+      "campaign_id": "qu2pp-thelma-and-louise",
+      "category": "Animals",
+      "image_height": 361,
+      "image_sha256": "3d5eb96bef603a27cc4b9bda8ff24d3c309a943271bf962066b214c7ed2c00a3",
+      "image_width": 640,
+      "sample_idx": 151
+    },
+    {
+      "campaign_id": "r6fv4y-billy-d",
+      "category": "Medical",
+      "image_height": 304,
+      "image_sha256": "b3bb605cec0522b977be1575f753e9c72139242ca91a5024d129d30ca1c22bf1",
+      "image_width": 538,
+      "sample_idx": 152
+    },
+    {
+      "campaign_id": "rafael-vargas",
+      "category": "Memorial",
+      "image_height": 312,
+      "image_sha256": "597de31240d6cbb68438896fed5c027b5cb0dc90c81aef4f226281ef1703d906",
+      "image_width": 552,
+      "sample_idx": 153
+    },
+    {
+      "campaign_id": "raise-the-new-moon",
+      "category": "Emergency",
+      "image_height": 305,
+      "image_sha256": "14f0e7468eefd90f7377c69500d00f2dcf7f5846f51c8aa8818c0d0b40243955",
+      "image_width": 540,
+      "sample_idx": 154
+    },
+    {
+      "campaign_id": "rebuilding-after-home-and-studio-explosion",
+      "category": "Emergency",
+      "image_height": 1708,
+      "image_sha256": "2308123454ad59b63cb783811f68ee5576f25c28d71d46b70e6aca511a294300",
+      "image_width": 3024,
+      "sample_idx": 155
+    },
+    {
+      "campaign_id": "reesie-belles-spinal-surgery",
+      "category": "Animals",
+      "image_height": 635,
+      "image_sha256": "ba2fdd977b25503e16ce9123c45e2f468d593a3e773f03bd7fdabe5d01075915",
+      "image_width": 1125,
+      "sample_idx": 156
+    },
+    {
+      "campaign_id": "remy-the-newfs-emergency-surgery",
+      "category": "Animals",
+      "image_height": 1308,
+      "image_sha256": "4f0fd23bbc8dab1f1f79816a936c06b532a1ff54eb671cbd5efe8428bd594716",
+      "image_width": 2316,
+      "sample_idx": 157
+    },
+    {
+      "campaign_id": "rent-is-due-drowning-in-medical-debt",
+      "category": "Financial Emergency",
+      "image_height": 813,
+      "image_sha256": "0d91e37a70096bacc06d2029bae2e145626fdc2eee98721aea451beddb2dde56",
+      "image_width": 1440,
+      "sample_idx": 158
+    },
+    {
+      "campaign_id": "richard-sharpe",
+      "category": "Memorial",
+      "image_height": 725,
+      "image_sha256": "dfe0ee8ab6b0498486c5e7147a7e8dc60a6bee861f0e84e250b4ce896a608b3d",
+      "image_width": 1284,
+      "sample_idx": 160
+    },
+    {
+      "campaign_id": "richie-and-debbie",
+      "category": "Emergency",
+      "image_height": 1708,
+      "image_sha256": "195b97d9af8022516a140755a83fceede07c93fdb0974a27dc86e8c04718efc4",
+      "image_width": 3024,
+      "sample_idx": 161
+    },
+    {
+      "campaign_id": "rkh7ky-reaching-out-for-a-little-help",
+      "category": "Medical",
+      "image_height": 1308,
+      "image_sha256": "7305ea3df312a64fa441a671ff82dcf049aa6cab8822aa336929522f997c3f71",
+      "image_width": 2316,
+      "sample_idx": 162
+    },
+    {
+      "campaign_id": "robert-and-gennys-family",
+      "category": "Emergency",
+      "image_height": 649,
+      "image_sha256": "21ef2b0b1e3096fab4a07a35738fe5e1cf4c8e827d905f29e4386752371f28f1",
+      "image_width": 1150,
+      "sample_idx": 163
+    },
+    {
+      "campaign_id": "rosal-family-tragedy",
+      "category": "Memorial",
+      "image_height": 423,
+      "image_sha256": "ed2c92c8e8c1062079aace768db069dcb440a818957ffd0d8cfbf285ac8837a1",
+      "image_width": 750,
+      "sample_idx": 164
+    },
+    {
+      "campaign_id": "ryan-marsan-family",
+      "category": "Medical",
+      "image_height": 813,
+      "image_sha256": "2ab2c904c42507f5ca439568e05e0d8e7100e761424b8f32255d63b4eeec97fa",
+      "image_width": 1440,
+      "sample_idx": 165
+    },
+    {
+      "campaign_id": "sandra-lee-and-savannah-lee",
+      "category": "Memorial",
+      "image_height": 813,
+      "image_sha256": "47e97c57bf9ab28aa9411bc5eb0aef716d1a2198ae611ea40197584dfe177b5d",
+      "image_width": 1440,
+      "sample_idx": 166
+    },
+    {
+      "campaign_id": "save-jumanji",
+      "category": "Animals",
+      "image_height": 1708,
+      "image_sha256": "0cbd37b5736e948d7486f08da760bcb4c1ea289da68490cb60f0a84bd4e9c2f9",
+      "image_width": 3024,
+      "sample_idx": 167
+    },
+    {
+      "campaign_id": "save-this-helpless-puppy-from-grand-turk",
+      "category": "Animals",
+      "image_height": 1708,
+      "image_sha256": "69fc67480d15a2b368dc976a5fc8ec61c2102dc42431f6646aedec20c5374f0b",
+      "image_width": 3024,
+      "sample_idx": 168
+    },
+    {
+      "campaign_id": "sc6h5-bathtub",
+      "category": "Animals",
+      "image_height": 985,
+      "image_sha256": "e56dbf6c507824c0807de84e74acb34056402191fb860ff737143ae9f9b4e912",
+      "image_width": 1744,
+      "sample_idx": 169
+    },
+    {
+      "campaign_id": "se2ju9-total-loss-fire",
+      "category": "Emergency",
+      "image_height": 725,
+      "image_sha256": "3eea48361012f134c00270e713931ea8dfd2e8f5912cc623d262c52f83fd58f7",
+      "image_width": 1284,
+      "sample_idx": 170
+    },
+    {
+      "campaign_id": "searching-miles-for-miles",
+      "category": "Emergency",
+      "image_height": 433,
+      "image_sha256": "c8b9fc60f5214c168f26f35eb33538e46e2df9078cd76a28774910be9b2daff6",
+      "image_width": 768,
+      "sample_idx": 171
+    },
+    {
+      "campaign_id": "send-some-love-and-support-to-the-lamberts",
+      "category": "Financial Emergency",
+      "image_height": 725,
+      "image_sha256": "99bd7f4cf67dbc10043fa3b852df668c96ad5e224d56dad6a99218b0252707fd",
+      "image_width": 1284,
+      "sample_idx": 172
+    },
+    {
+      "campaign_id": "sgcha-please-donate-to-help-my-grandmother",
+      "category": "Emergency",
+      "image_height": 1708,
+      "image_sha256": "3eceab26a2cda9864ed25c8753464bb282ff87e9f91491a248215fa5e13cd9b9",
+      "image_width": 3024,
+      "sample_idx": 173
+    },
+    {
+      "campaign_id": "sindy-and-josh-dayment-house-fire",
+      "category": "Emergency",
+      "image_height": 542,
+      "image_sha256": "17756025b217d61c8b55f5c0c63e5da5f56e2e47b28a8ed6ecc8be880d35c356",
+      "image_width": 960,
+      "sample_idx": 174
+    },
+    {
+      "campaign_id": "smwrrt-vet-expenses",
+      "category": "Animals",
+      "image_height": 1694,
+      "image_sha256": "66567dbae347e3d169938565717f311a53a9bef0eb775b0e748448d3679de0f2",
+      "image_width": 3000,
+      "sample_idx": 175
+    },
+    {
+      "campaign_id": "stephanie-60th-bday-wish-for-catmandoo-rescue",
+      "category": "Animals",
+      "image_height": 1157,
+      "image_sha256": "595ea8eeee1f13b02f34325f1d1d2db83ec5353c59c799f07a9723178241f6dd",
+      "image_width": 2048,
+      "sample_idx": 176
+    },
+    {
+      "campaign_id": "support-for-carters-partner-and-children",
+      "category": "Financial Emergency",
+      "image_height": 660,
+      "image_sha256": "54d477306717b5c42962362e6a484fb43a1ae93865cbc916519c1b0b2b615d5b",
+      "image_width": 1169,
+      "sample_idx": 177
+    },
+    {
+      "campaign_id": "support-karina-while-she-heals",
+      "category": "Financial Emergency",
+      "image_height": 867,
+      "image_sha256": "b00f08163f246f2c4486a145c54a7b2d294b031ab796033534a435870d99f899",
+      "image_width": 1536,
+      "sample_idx": 178
+    },
+    {
+      "campaign_id": "supporting-the-bentley-family",
+      "category": "Memorial",
+      "image_height": 305,
+      "image_sha256": "38e1dfd59bda589c6c539f4c64392ec05554e2c44fdbd27b0f5941ed8f3b7dc2",
+      "image_width": 540,
+      "sample_idx": 179
+    },
+    {
+      "campaign_id": "tasha-needs-a-mast-cell-tumor-removed",
+      "category": "Animals",
+      "image_height": 2277,
+      "image_sha256": "bae30038c80691e147b48c47a68596cddd49958936ac4e61f15210fd6e151f84",
+      "image_width": 4032,
+      "sample_idx": 180
+    },
+    {
+      "campaign_id": "team-christie-fight-against-brain-cancer",
+      "category": "Medical",
+      "image_height": 282,
+      "image_sha256": "afa8520b1126859e1b94f9062da3941f0aa33d1ed7f06c60cf03eb5df6073bfc",
+      "image_width": 500,
+      "sample_idx": 181
+    },
+    {
+      "campaign_id": "the-family-of-tommy-al-byers",
+      "category": "Memorial",
+      "image_height": 2277,
+      "image_sha256": "df0f7bdad23f8902ed61a9aa0039578a45a12291aaba622c5ca575f663fd2a58",
+      "image_width": 4032,
+      "sample_idx": 182
+    },
+    {
+      "campaign_id": "the-help-liz-martin-fund",
+      "category": "Emergency",
+      "image_height": 676,
+      "image_sha256": "3ef5dcc66e293afcf1ab12eb1381ae47b9fd1714f9ce6f01d3cdc98cbbe15186",
+      "image_width": 1197,
+      "sample_idx": 183
+    },
+    {
+      "campaign_id": "the-kiger-family-samantha-kiger",
+      "category": "Medical",
+      "image_height": 1157,
+      "image_sha256": "3b8950de338d3dff735870b6f7da4b330ba7f61130866c4d76e29623247547cd",
+      "image_width": 2048,
+      "sample_idx": 184
+    },
+    {
+      "campaign_id": "the-matulka-family",
+      "category": "Medical",
+      "image_height": 1461,
+      "image_sha256": "6eea532a1d9c986d77ad8eeb2fcd53fd53acc71bba94b862b2b7c1128568cae3",
+      "image_width": 2586,
+      "sample_idx": 185
+    },
+    {
+      "campaign_id": "tino-moreno",
+      "category": "Memorial",
+      "image_height": 320,
+      "image_sha256": "b856b5b92f40d4adfd188fb0c149f56de7b98f019e4803ef96653ba240973dad",
+      "image_width": 567,
+      "sample_idx": 186
+    },
+    {
+      "campaign_id": "tom-iredales-medical-and-funeral-expenses",
+      "category": "Memorial",
+      "image_height": 1695,
+      "image_sha256": "266fe5c46e1e6c09da844480ad5106925f2fdba6a4e50ea8bf852ebe471ee881",
+      "image_width": 3001,
+      "sample_idx": 187
+    },
+    {
+      "campaign_id": "treatment-for-hazardous-biotoxin-attacking-organs",
+      "category": "Medical",
+      "image_height": 406,
+      "image_sha256": "cba981096e8ae8f3a94e36840558c2b5b730c41f376d846de0883794c45adf1b",
+      "image_width": 720,
+      "sample_idx": 188
+    },
+    {
+      "campaign_id": "tribute-to-john-strezinski",
+      "category": "Memorial",
+      "image_height": 1080,
+      "image_sha256": "dd380cfe891b6f9cee47e207162d585d8a0780469683474104352e10e307df7b",
+      "image_width": 1911,
+      "sample_idx": 189
+    },
+    {
+      "campaign_id": "tristan-howard",
+      "category": "Memorial",
+      "image_height": 1694,
+      "image_sha256": "c75994c1b89de428bb31206298f7258c658d9480ad3a5b4fa56035693f8dbd5b",
+      "image_width": 3000,
+      "sample_idx": 190
+    },
+    {
+      "campaign_id": "two-dogs-that-have-been-dumped-in-a-gas-station",
+      "category": "Animals",
+      "image_height": 1281,
+      "image_sha256": "be3f9525bf2a0be1a18c9fc72ee28ba9686d567861a35e9bcc1cea45379a6e98",
+      "image_width": 2268,
+      "sample_idx": 191
+    },
+    {
+      "campaign_id": "twypa-i-hate-to-ask-but",
+      "category": "Financial Emergency",
+      "image_height": 1762,
+      "image_sha256": "c27b9a68e4f7bbdbed0c1424e4f54329d38822bb4f311176df50c13248221362",
+      "image_width": 3120,
+      "sample_idx": 192
+    },
+    {
+      "campaign_id": "typhoon-paeng-relief-for-the-sermeno-family",
+      "category": "Emergency",
+      "image_height": 661,
+      "image_sha256": "fa0ff876f32037a047f2dd50c6987a2f6434c88277051ed6fe20ad6f4531bc4d",
+      "image_width": 1170,
+      "sample_idx": 193
+    },
+    {
+      "campaign_id": "very-early-joy-and-unexpected-costs",
+      "category": "Medical",
+      "image_height": 677,
+      "image_sha256": "e88c1a905e5b944e23a68d89a7af468740946d9887be5e63082b2077b3184eeb",
+      "image_width": 1200,
+      "sample_idx": 194
+    },
+    {
+      "campaign_id": "vivianes-expenses",
+      "category": "Medical",
+      "image_height": 389,
+      "image_sha256": "c1cf21b2d6771579f44ee872cacc29b146e8788866eab6cc3292b168724f1cc1",
+      "image_width": 583,
+      "sample_idx": 195
+    },
+    {
+      "campaign_id": "we-wont-let-megan-fight-alone",
+      "category": "Medical",
+      "image_height": 884,
+      "image_sha256": "83e621b69318641fa58eb0c5c5e984701a1ddf33a399cfd3bb516eec92839b84",
+      "image_width": 1565,
+      "sample_idx": 196
+    },
+    {
+      "campaign_id": "willie-tate-funeral-and-family-support",
+      "category": "Memorial",
+      "image_height": 610,
+      "image_sha256": "ea7c164a3668daf226fb095a56b1999b084b0d8740e752783b01c59e353ba6ad",
+      "image_width": 1080,
+      "sample_idx": 197
+    },
+    {
+      "campaign_id": "wpswmt-to-raise-money-to-save-my-puppy",
+      "category": "Animals",
+      "image_height": 364,
+      "image_sha256": "9fc22c5b0a09cebe69bdf0e9be4e6777e36704155272987158bea59e33f73514",
+      "image_width": 648,
+      "sample_idx": 198
+    },
+    {
+      "campaign_id": "xzqkj-help-for-my-family",
+      "category": "Financial Emergency",
+      "image_height": 1624,
+      "image_sha256": "b452968065aed1047a2764f66d2a50402b53b9b0e4022fb2ee5039a7d3f78d98",
+      "image_width": 884,
+      "sample_idx": 199
+    }
+  ],
+  "lineage": "Human annotation of the 194 US D002 covers in 01_build_face_reference.ipynb.",
+  "protocol": {
+    "ambiguous": "Mark included human faces whose visibility/boundary is difficult (profile, occlusion, mask). This is a subset of n_faces. Unresolved human-vs-nonhuman candidates require follow-up before finalising.",
+    "box": "Draw every included face: tight axis-aligned visible face envelope, forehead/hairline to chin and outer facial sides; exclude surrounding hair, halo and clothing. Clip to the image; do not extrapolate hidden or off-frame edges.",
+    "drawing": "Any visible drawing/cartoon element, including a decorative drawn halo, sets is_drawing=1; photographed faces still count.",
+    "face": "A recognisable real human face; include profiles/occluded faces, printed photos and collages; exclude animals, drawings and a back of the head with no visible face.",
+    "image_type": "Use the dominant presentation: photo, collage, text_graphic, composite_graphic, screenshot, logo, stock, cartoon. Decorative overlays alone need not change a photo into a composite_graphic. Use stock only when its origin is known.",
+    "largest": "Largest reviewed visible box by area; exact ties resolve by left edge then top edge then right/bottom. Record difficult near-ties in notes.",
+    "no_face": "Explicitly confirm zero included faces; counts and area are zero, all four largest-box edges are missing.",
+    "notes": "Describe boundary/inclusion choices without names, identities or demographic inferences.",
+    "tiny": "Subset of included faces whose reviewed box width is strictly less than 0.02 of the oriented full-image width; derive from the reviewed boxes.",
+    "version": "face-reference-human-v1"
+  },
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7"
+}

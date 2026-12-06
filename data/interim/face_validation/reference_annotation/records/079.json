@@ -1,0 +1,42 @@
+{
+  "campaign_id": "help-me-save-baruchas-mothers-life",
+  "category": "Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        224.10370709985096,
+        0.0,
+        319.2380915071801,
+        113.7784689371232
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        157.66064497409727,
+        212.4363490632423,
+        226.11713322487378,
+        284.91968956406447
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 294,
+  "image_sha256": "ff0749d78533ea79789c683f5b72e140aeaca03caf370f2aed385ba0bbe7fb50",
+  "image_type": "photo",
+  "image_width": 521,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "grandmother (face cut at top) and baby; person on laptop screen in background",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:42:20.491046+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 79,
+  "status": "reviewed"
+}

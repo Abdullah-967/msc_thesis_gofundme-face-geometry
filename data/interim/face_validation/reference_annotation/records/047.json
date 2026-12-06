@@ -1,0 +1,33 @@
+{
+  "campaign_id": "eccfxq-stephanies-cancer-battle",
+  "category": "Medical",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        1299.7619551770142,
+        2.8503700279620716,
+        2135.3310160873716,
+        1261.2782674314158
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 1961,
+  "image_sha256": "187152faaf9a6a3d23d64fb4f22b4116d7ed91db614fd57df86ed54bc30498e3",
+  "image_type": "photo",
+  "image_width": 3471,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:40:56.232475+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 47,
+  "status": "reviewed"
+}

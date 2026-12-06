@@ -1,0 +1,96 @@
+{
+  "campaign_id": "help-the-beloved-mazariego-family",
+  "category": "Medical",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        1865.5260518106759,
+        287.4555947624608,
+        1972.1674146221226,
+        399.05594325894845
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        903.2737548143634,
+        381.6957214059221,
+        995.0349274660737,
+        488.337084217369
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        806.5525187760743,
+        364.33549955289595,
+        878.473437881469,
+        463.53676728447454
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        590.7897614598909,
+        384.17575309921153,
+        682.5509341116011,
+        480.89698913750067
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        1223.1978432487044,
+        292.4145804475013,
+        1324.8791426735725,
+        384.17575309921153
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        1632.403072641466,
+        334.57511923342236,
+        1736.564403759624,
+        448.6565771247376
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        1451.3607590313354,
+        399.05594325894845,
+        1533.2018049098874,
+        508.1773377636848
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        1515.8415830568613,
+        671.8594295207895,
+        1617.5228824817295,
+        785.940887412105
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 1433,
+  "image_sha256": "c7da98c80fd715406130abfe7fd788c39ea61556ffcc478eb09df02f2599065b",
+  "image_type": "photo",
+  "image_width": 2537,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "group of eight with similar-size small faces; largest is ambiguous",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:43:21.045925+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 91,
+  "status": "reviewed"
+}

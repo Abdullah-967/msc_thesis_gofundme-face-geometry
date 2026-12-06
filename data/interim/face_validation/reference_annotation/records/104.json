@@ -1,0 +1,51 @@
+{
+  "campaign_id": "in-memory-of-stacey-thomas",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        417.7104473053991,
+        38.70137569005897,
+        537.4184850188491,
+        185.12112429824583
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        363.29770289019456,
+        343.41274441520454,
+        485.9737084808376,
+        530.394720678362
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        611.6176819486735,
+        204.90757681286564,
+        716.4858802761587,
+        340.4447765380115
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 578,
+  "image_sha256": "992951a72d9782b794d85eaab41c86c0ebfa42d2248185f73348219680bca988",
+  "image_type": "photo",
+  "image_width": 1024,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "three faces; chin cut at bottom",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:44:46.236337+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 104,
+  "status": "reviewed"
+}

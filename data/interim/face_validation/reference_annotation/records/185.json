@@ -1,0 +1,69 @@
+{
+  "campaign_id": "the-matulka-family",
+  "category": "Medical",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        476.8954803401817,
+        710.3372720037589,
+        670.9617373040037,
+        939.688302961003
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        796.9787872805115,
+        249.11486908974052,
+        1023.8094772382254,
+        569.1981760300703
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        1409.421650166339,
+        352.44885007047696,
+        1623.6506351264024,
+        647.328747015505
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        1845.4406430850563,
+        670.0118160112764,
+        2011.7831490540461,
+        884.2408009713396
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        1217.8757342020476,
+        685.1338620084574,
+        1386.738581170568,
+        904.4035289675809
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 1461,
+  "image_sha256": "6eea532a1d9c986d77ad8eeb2fcd53fd53acc71bba94b862b2b7c1128568cae3",
+  "image_type": "photo",
+  "image_width": 2586,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "family of five in tulip garden",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:49:55.017397+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 185,
+  "status": "reviewed"
+}

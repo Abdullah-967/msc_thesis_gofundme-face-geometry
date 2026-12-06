@@ -1,0 +1,42 @@
+{
+  "campaign_id": "found-the-perfect-new-home-but-need-to-secure-it",
+  "category": "Financial Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        1608.9537902475302,
+        0.0,
+        2779.4212020014884,
+        1136.290773025672
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        110.08185289354063,
+        414.92356722047475,
+        1347.9142955398129,
+        1627.0
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 1627,
+  "image_sha256": "f8764f2a8facda383bf137168b8c91932537a440246510b3566fda82d453e8f0",
+  "image_type": "photo",
+  "image_width": 2880,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "selfie, face rotated about 60%, hand on mouth, glasses",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:41:31.972232+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 60,
+  "status": "reviewed"
+}

@@ -1,0 +1,4 @@
+model,d_auroc,paired_ci_low,paired_ci_high,unpaired_ci_low,unpaired_ci_high,replicate_corr,share_paired_above_zero
+logreg,0.000328,-0.00102,0.001693,-0.014115,0.013424,0.98979,0.69
+gam,0.000925,-0.000902,0.002825,-0.012785,0.013902,0.98048,0.839
+xgb,0.00222,-0.000693,0.005308,-0.011682,0.015156,0.951373,0.9355

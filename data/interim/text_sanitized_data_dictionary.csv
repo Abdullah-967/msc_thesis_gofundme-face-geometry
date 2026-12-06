@@ -1,0 +1,9 @@
+column,description,source
+campaign_id,Campaign key in fs1.csv row order,campaign_id
+is_quarantined,1 if flagged by the phrase-specific Stage-1 post-launch text sieve; otherwise 0,Stage-1 sieve
+fallback_triggered,1 if the never-zero word floor triggered a narrower or unexcised fallback,Stage-2 sanitizer
+update_copied_from_launch,1 if >=50% verbatim overlap with update_text blocked Rule-4 deletion,Rule-4 copy-direction guard
+desc_chars_clean,Characters in sanitized description text_clean,Stage-2 sanitizer
+desc_words_clean,Whitespace-separated words in text_clean (strictly > 0),Stage-2 sanitizer
+mean_word_length_clean,desc_chars_clean / desc_words_clean on text_clean,Stage-2 sanitizer
+text_clean,Structurally sanitized campaign description,Stage-2 sanitizer

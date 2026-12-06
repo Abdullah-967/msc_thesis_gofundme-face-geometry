@@ -1,0 +1,182 @@
+{
+  "run_label": "fs1_fs2_fs3_nested_5x5_unweighted",
+  "notes": "Primary unweighted 5x5 nested-CV visual ladder (FS1 -> FS2 -> FS3) across LogisticRegression -> PenalizedLogitGAM -> XGBClassifier: cross-entropy estimation, 12-trial inner Log-Loss tuning, 2,000-replicate paired bootstrap CIs, subgroup slicing, post-eval threshold audit (0.50, Max Cohen's kappa, Youden's J), and Appendix log-odds mechanisms",
+  "seed": 42,
+  "n_outer_folds": 5,
+  "n_inner_folds": 5,
+  "feature_recipes": {
+    "FS1": {
+      "sources": [
+        "data/processed/fs1.csv"
+      ],
+      "include_cols": null,
+      "drop_cols": [],
+      "pca_prefix": null,
+      "pca_n_components": null
+    },
+    "FS2": {
+      "sources": [
+        "data/processed/fs2.csv"
+      ],
+      "include_cols": null,
+      "drop_cols": [],
+      "pca_prefix": null,
+      "pca_n_components": null
+    },
+    "FS3": {
+      "sources": [
+        "data/processed/fs3.csv"
+      ],
+      "include_cols": null,
+      "drop_cols": [],
+      "pca_prefix": null,
+      "pca_n_components": null
+    }
+  },
+  "comparisons": [
+    [
+      "FS1",
+      "FS2"
+    ],
+    [
+      "FS2",
+      "FS3"
+    ]
+  ],
+  "stages": [
+    "baseline",
+    "tuned"
+  ],
+  "model_families": [
+    "logreg",
+    "gam",
+    "xgb"
+  ],
+  "n_tuning_trials": 12,
+  "n_bootstrap": 2000,
+  "export_plots": true,
+  "subgroup_contrast": [
+    "FS2",
+    "FS3"
+  ],
+  "error_analysis_feature_set": "FS3",
+  "mechanism_feature_set": "FS3",
+  "mechanism_families": [
+    "gam"
+  ],
+  "baseline_params": {
+    "logreg": {
+      "C": 1.0,
+      "l1_ratio": 0.0,
+      "solver": "lbfgs",
+      "max_iter": 2000
+    },
+    "gam": {
+      "lam": 10.0,
+      "n_splines": 10,
+      "lam_linear": 1.0
+    },
+    "xgb": {
+      "objective": "binary:logistic",
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "min_child_weight": 1.0,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0
+    }
+  },
+  "search_spaces": {
+    "logreg": {
+      "C": [
+        0.001,
+        0.00284804,
+        0.00811131,
+        0.0231013,
+        0.06579332,
+        0.18738174,
+        0.53366992,
+        1.51991108,
+        4.32876128,
+        12.32846739,
+        35.11191734,
+        100.0
+      ],
+      "l1_ratio": [
+        0.0
+      ],
+      "solver": [
+        "lbfgs"
+      ],
+      "max_iter": [
+        2000
+      ]
+    },
+    "gam": {
+      "lam": [
+        0.1,
+        0.5,
+        2.0,
+        10.0,
+        50.0,
+        250.0
+      ],
+      "n_splines": [
+        10
+      ],
+      "lam_linear": [
+        1.0,
+        10.0
+      ]
+    },
+    "xgb": {
+      "n_estimators": [
+        150,
+        300,
+        450
+      ],
+      "learning_rate": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "max_depth": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "min_child_weight": [
+        1.0,
+        5.0,
+        10.0,
+        20.0
+      ],
+      "subsample": [
+        0.7,
+        0.85,
+        1.0
+      ],
+      "colsample_bytree": [
+        0.5,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "reg_lambda": [
+        0.5,
+        1.0,
+        5.0,
+        10.0
+      ],
+      "reg_alpha": [
+        0.0,
+        0.1,
+        1.0
+      ]
+    }
+  }
+}

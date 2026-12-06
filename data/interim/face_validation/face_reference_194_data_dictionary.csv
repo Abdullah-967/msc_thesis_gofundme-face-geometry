@@ -1,0 +1,19 @@
+column,description,source,decision_id
+sample_idx,Original zero-based sample/sample_ids.csv position; retain gaps after the US filter,sample/sample_ids.csv,D002
+campaign_id,Sample campaign ID present in fs1.csv; one row per US cover,sample/sample_ids.csv + fs1.csv IDs,"D002, D010, D019"
+category,Category in the original sample list,sample/sample_ids.csv,D002
+n_faces,"Number of human-reviewed real human face boxes, including photographed photos and collages; exclude drawn/animal faces",human review: all face boxes,D020
+n_tiny,Included boxes with width / oriented full-image width < 0.02; subset of n_faces,human-reviewed box widths,D020
+n_ambiguous,Included faces marked profile/occlusion/mask/boundary difficulty; subset of n_faces,human review: per-face ambiguous flag,D020
+is_drawing,"1 if any drawing/cartoon element occurs, including decorative overlays; otherwise 0",human scene review,D020
+is_photo_of_photo,1 if the cover photographs a printed photo or screen; otherwise 0,human scene review,D020
+has_animal,1 if any animal is visible; animals are not included in n_faces,human scene review,D020
+is_collage,1 if several photos are combined in the cover; otherwise 0; distinct from dominant image_type,human scene review,D020
+image_type,Dominant presentation: photo / collage / text_graphic / composite_graphic / screenshot / logo / stock / cartoon,human scene review,D020
+notes,Review notes about inclusion/boundaries/near-ties; no names or demographic inferences,human review,D020
+box_x0,Largest reviewed visible-face box left edge / oriented image width; missing with zero faces,human-drawn pixel boxes,"D020, D021"
+box_y0,Largest reviewed visible-face box top edge / oriented image height; missing with zero faces,human-drawn pixel boxes,"D020, D021"
+box_x1,Largest reviewed visible-face box right edge / oriented image width; missing with zero faces,human-drawn pixel boxes,"D020, D021"
+box_y1,Largest reviewed visible-face box bottom edge / oriented image height; missing with zero faces,human-drawn pixel boxes,"D020, D021"
+largest_face_area_frac,(box_x1-box_x0)*(box_y1-box_y0); largest visible rectangle/full image; 0 with zero faces,derived from human-reviewed boxes,D021
+annotator,Human reviewer and protocol version,review record,D020

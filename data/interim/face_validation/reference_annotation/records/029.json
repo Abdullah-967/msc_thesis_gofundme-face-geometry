@@ -1,0 +1,33 @@
+{
+  "campaign_id": "burhan-mossa-spindary",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        314.70491715488953,
+        20.735576260108814,
+        396.82642417357545,
+        144.73905185832444
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 480,
+  "image_sha256": "b6a28f202d2fe86551f9b1f284f3cdd583dfe355defcf3efeca38a52d46a4c86",
+  "image_type": "photo",
+  "image_width": 850,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "snow background",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:39:19.473833+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 29,
+  "status": "reviewed"
+}

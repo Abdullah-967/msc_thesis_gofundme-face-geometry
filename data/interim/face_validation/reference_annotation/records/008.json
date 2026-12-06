@@ -1,0 +1,69 @@
+{
+  "campaign_id": "abigail-denise-moore",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        232.91217223410763,
+        65.59882484375055,
+        316.3862687801601,
+        180.37570759457265
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        362.29702188048896,
+        140.72551173519776,
+        455.1619542879723,
+        238.80757517680934
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        653.4129335848468,
+        130.2912496669412,
+        730.6264728899454,
+        245.0681324177633
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        909.0523542571325,
+        146.9860689761516,
+        1020.6989583874777,
+        269.0669351747534
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        84.74565086486452,
+        94.8147586348689,
+        185.95799292695312,
+        226.2864606949015
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 607,
+  "image_sha256": "8f85f4c3f890ca41ffa43cf282c7657b6efd9f4ecc23be97c62614b244179259",
+  "image_type": "photo",
+  "image_width": 1080,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:38:14.980200+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 8,
+  "status": "reviewed"
+}

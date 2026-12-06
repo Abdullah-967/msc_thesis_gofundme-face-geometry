@@ -1,0 +1,33 @@
+{
+  "campaign_id": "my-mom-during-open-heart-surgery",
+  "category": "Financial Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        172.73236404280905,
+        42.01979817193805,
+        363.47067465053885,
+        238.49791905258564
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 258,
+  "image_sha256": "7eb9d8315d5a9645a350d135e6b76a92b9eea804066d7e5edb36ece3194de4f6",
+  "image_type": "photo",
+  "image_width": 457,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "face rotated about 60 degrees, close-up, child forehead only visible",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:47:00.305927+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 134,
+  "status": "reviewed"
+}

@@ -1,0 +1,60 @@
+{
+  "campaign_id": "raise-the-new-moon",
+  "category": "Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": true,
+      "box_px": [
+        77.84931646450457,
+        173.3685241365131,
+        83.58816060204566,
+        180.15079448087988
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        131.58576611602584,
+        213.54043309930086,
+        137.32461025356693,
+        221.8878427539061
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        436.7879316125301,
+        183.2810731013568,
+        442.5267757500711,
+        190.58505654913643
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        429.4839481647505,
+        197.88903999691598,
+        435.2227923022916,
+        203.1061710310443
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 305,
+  "image_sha256": "14f0e7468eefd90f7377c69500d00f2dcf7f5846f51c8aa8818c0d0b40243955",
+  "image_type": "photo",
+  "image_width": 540,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "sailboat with tiny people; some facing away",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:48:05.866709+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 154,
+  "status": "reviewed"
+}

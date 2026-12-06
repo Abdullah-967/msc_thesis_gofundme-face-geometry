@@ -1,0 +1,4 @@
+feature_set,model,cutoff,tau_mean,tau_sd,tn,fp,fn,tp,precision_mean,precision_sd,recall_mean,recall_sd,specificity_mean,specificity_sd,balanced_accuracy_mean,balanced_accuracy_sd,cohen_kappa_mean,cohen_kappa_sd,f1_mean,f1_sd
+FS3,gam,fixed_0.50,0.5,0.0,11240,321,2324,593,0.6476,0.0474,0.2033,0.0229,0.9722,0.003,0.5878,0.0125,0.2359,0.0321,0.3093,0.0315
+FS3,gam,inner_oof_max_kappa,0.3106,0.0099,10070,1491,1582,1335,0.4729,0.0195,0.4577,0.0183,0.871,0.0102,0.6644,0.0088,0.3326,0.0182,0.4649,0.0141
+FS3,gam,inner_oof_youden_j,0.2115,0.0095,8215,3346,967,1950,0.3685,0.0149,0.6685,0.037,0.7106,0.0194,0.6896,0.0163,0.2906,0.0239,0.4748,0.0177

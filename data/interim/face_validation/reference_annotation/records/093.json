@@ -1,0 +1,69 @@
+{
+  "campaign_id": "help-us-give-chris-allen-a-memorial",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        746.0012843750026,
+        331.0873967973862,
+        1167.031752842144,
+        819.1846655513286
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        2035.1742232212937,
+        1392.978401338406,
+        2195.3893572397637,
+        1586.7269355002763
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        492.63781662486434,
+        1560.6454020554092,
+        686.3863507867347,
+        1773.0236029636133
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        2795.2646264717087,
+        237.93906306571762,
+        2910.7685602989777,
+        379.52453033785355
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        3428.673295847054,
+        1329.6375344008716,
+        3555.3550297221236,
+        1422.7858681325401
+      ]
+    }
+  ],
+  "has_animal": true,
+  "image_height": 2160,
+  "image_sha256": "9a16a5508ad87a1bae7123ac54c28f754e9b972bd32d52a85d35a2cd5237a077",
+  "image_type": "collage",
+  "image_width": 3823,
+  "is_collage": true,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "collage of five scanned prints; animals",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:43:24.890876+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 93,
+  "status": "reviewed"
+}

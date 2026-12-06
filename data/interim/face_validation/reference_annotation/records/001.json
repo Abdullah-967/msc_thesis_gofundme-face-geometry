@@ -1,0 +1,60 @@
+{
+  "campaign_id": "3cc8jr-emmanuel-martinez",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        86.15589648329757,
+        153.03059265573643,
+        225.1924385428162,
+        275.11145885433814
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        482.9187116287531,
+        232.157080006682,
+        599.3476858737158,
+        358.75945976819486
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        736.1234711517789,
+        284.15448598016053,
+        861.595472522564,
+        407.36573056949
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        991.5889874562604,
+        207.28875541067055,
+        1106.8875833104953,
+        335.0215135629112
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 661,
+  "image_sha256": "5b69cb05e8a747aee23e78736e84a987349fe83d2b22beafb7a2285f1dc679c2",
+  "image_type": "photo",
+  "image_width": 1170,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:38:01.105498+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 1,
+  "status": "reviewed"
+}

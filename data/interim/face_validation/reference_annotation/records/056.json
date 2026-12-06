@@ -1,0 +1,42 @@
+{
+  "campaign_id": "find-funeral-and-barrel",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        667.729570470754,
+        217.05877446488964,
+        942.1767485210721,
+        598.8001167735625
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        290.5058771834855,
+        147.0352146331212,
+        699.353113620585,
+        660.0
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 660,
+  "image_sha256": "e3de2f5efaccd75250ee9e9feb331bd42ab18746fccc4ee668d42e508c65d575",
+  "image_type": "photo",
+  "image_width": 1169,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "selfie, face overlap",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:41:13.849409+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 56,
+  "status": "reviewed"
+}

@@ -1,0 +1,22 @@
+campaign_id,outer_fold,y_true,pred_prob,total_log_odds,component,formatted_value,log_odds_contribution
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,Baseline (cohort mean),train-fold mean,-1.693151
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,log_goal,"Goal = $22,000 (log 10.00)",-1.089741
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,category_primary,Category = Memorial,0.82059
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,mean_word_length,Mean word length = 5.91,0.268774
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,face_prominence_P,Face prominence P = 0.17,-0.104512
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,face_largest_centeredness,Face centeredness = 0.92,0.079203
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,face_none,No face (k = 0) = 0 (No),0.07893
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,img_sharpness,Sharpness = 0.0019,-0.064583
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,img_saturation,Saturation = 0.28,-0.046961
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,census_region,Census region = South,-0.043491
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,face_area_total_ratio,Face union area = 0.17,0.040108
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,img_contrast,Contrast = 0.31,-0.034848
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,img_height,Image height (px) = 435,0.02965
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,img_width,Image width (px) = 769,-0.027704
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,desc_words,Description words = 360,0.016535
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,img_brightness,Brightness = 0.51,0.014831
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,launch_weekend,Weekend launch = 0 (No),-0.012728
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,img_colorfulness,Colorfulness = 0.14,-0.008877
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,face_multi,Multi-face (k ≥ 2) = 0 (No),-0.006224
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,img_aspect_ratio,Aspect ratio = 1.77,0.003062
+13-yo-funeral-and-emergency-fund,0,0,0.144522,-1.778226,face_count,Face count = 1,0.002911

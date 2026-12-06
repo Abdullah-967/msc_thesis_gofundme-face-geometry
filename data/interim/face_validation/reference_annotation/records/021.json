@@ -1,0 +1,51 @@
+{
+  "campaign_id": "baby-shane-hendrix",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        464.5512095770866,
+        160.7383973041227,
+        636.0296114504929,
+        337.7933325717861
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        859.0909472207776,
+        153.7677305613014,
+        1051.4813493226482,
+        399.13519990861437
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        656.9416116789571,
+        346.15813266317184,
+        760.1074794727137,
+        446.5357337597999
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 815,
+  "image_sha256": "847c74afda8eeb75e29e4c90b643d519ca34e330314ee26b8ea9610d1a88c473",
+  "image_type": "photo",
+  "image_width": 1443,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "parents and newborn",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:39:08.788410+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 21,
+  "status": "reviewed"
+}

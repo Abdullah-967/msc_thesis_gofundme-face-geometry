@@ -1,0 +1,51 @@
+{
+  "campaign_id": "help-the-ernst-family-with-medical-bills",
+  "category": "Medical",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        498.7440090989422,
+        375.7151356291117,
+        704.4728762114007,
+        550.9237861919198
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        706.7336329928562,
+        185.81156598684242,
+        916.9840136682258,
+        493.27448826480236
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        425.2694137016356,
+        179.02929564247574,
+        722.5589304630453,
+        366.67210850328945
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 661,
+  "image_sha256": "91c49ddf87420671b1f8d49d0c0ad52856c49ff308d1fff843005c9e646488dd",
+  "image_type": "photo",
+  "image_width": 1170,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "parents kissing newborn, faces in profile/tilted",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:43:22.430081+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 92,
+  "status": "reviewed"
+}

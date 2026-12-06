@@ -1,0 +1,9 @@
+subgroup_var,subgroup_level,n,obs_pos_rate,mean_pred_prob,auroc,fixed_050_fpr,fixed_050_fnr,max_kappa_fpr,max_kappa_fnr,youden_j_fpr,youden_j_fnr
+category_primary,Animals,2759,0.1417,0.1424,0.828,0.027,0.757,0.0718,0.5166,0.1457,0.335
+category_primary,Emergency,2447,0.1917,0.1918,0.76,0.0329,0.7399,0.1087,0.5565,0.2285,0.3987
+category_primary,Financial Emergency,1299,0.1509,0.1526,0.7673,0.029,0.7959,0.0898,0.5867,0.1677,0.449
+category_primary,Medical,3470,0.1841,0.1839,0.7496,0.0138,0.8717,0.095,0.6307,0.2356,0.4038
+category_primary,Memorial,4503,0.2714,0.2708,0.6955,0.0369,0.7921,0.2249,0.4918,0.5172,0.248
+face_regime,0_no_face,4522,0.1656,0.1658,0.8145,0.0305,0.7543,0.0912,0.5194,0.1853,0.3498
+face_regime,1_single_face,5659,0.2193,0.2192,0.7461,0.0269,0.7953,0.1487,0.5318,0.3375,0.3118
+face_regime,2_multi_face,4297,0.2157,0.2159,0.719,0.0258,0.8328,0.1454,0.575,0.343,0.343

@@ -1,0 +1,33 @@
+{
+  "campaign_id": "in-a-beautiful-memory-of-conchita-minchaca",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        849.0741059806389,
+        68.2310925893355,
+        1007.7386357724063,
+        267.4842230255085
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 1070,
+  "image_sha256": "40c238a9b846abe10584144d89caa90a02c30c0a603b1c4e2e4a02a0e03c906e",
+  "image_type": "photo",
+  "image_width": 1893,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "narrow portrait pillarboxed on black",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:44:40.966363+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 101,
+  "status": "reviewed"
+}

@@ -1,0 +1,13 @@
+# Pinned environment for frozen transformer text extraction and visual-blind encoder evaluation
+# (tools/build_text_encodings.py; Python 3.12, CPU-only PyTorch).
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.3
+pandas==3.0.6
+pyarrow==26.0.0
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.16.3
+tokenizers==0.23.3
+torch==2.15.0+cpu
+transformers==5.23.0
+xgboost==3.4.1

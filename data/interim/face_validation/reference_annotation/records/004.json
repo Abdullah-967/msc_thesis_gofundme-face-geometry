@@ -1,0 +1,42 @@
+{
+  "campaign_id": "75gda-help-me-keep-a-roof-over-my-head",
+  "category": "Financial Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        66.87970380724816,
+        49.07154701442613,
+        253.0105148035414,
+        282.964226492787
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        510.78412852293627,
+        29.40489528651591,
+        595.7721592042626,
+        141.08338188429184
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 410,
+  "image_sha256": "3d1b52af7e664ae6b9910bad4f33f15c557e69f610ef2eb801b023252f43d177",
+  "image_type": "composite_graphic",
+  "image_width": 727,
+  "is_collage": true,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "collage, same person in two collage pictures",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:38:08.943052+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 4,
+  "status": "reviewed"
+}

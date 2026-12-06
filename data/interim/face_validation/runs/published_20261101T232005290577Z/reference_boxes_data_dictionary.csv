@@ -1,0 +1,4 @@
+column,description,source,decision_id
+campaign_id,Campaign key; the 194 reference covers,campaign_id,"D002, D010"
+variant,"Detector and padding: mtcnn, scrfd, yunet (no pad) or <detector>_pad<frac>",src/face_detectors.py,F006
+boxes,"JSON list [[x0, y0, x1, y1, score], ...] as in full_detections.csv; every candidate with score >= 0.3",src/face_detectors.py,F006

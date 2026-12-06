@@ -1,0 +1,42 @@
+{
+  "campaign_id": "malacie-patterson",
+  "category": "Memorial",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        676.3683101350113,
+        100.04697155632527,
+        965.3973694257179,
+        485.5127337808384
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        218.30420533854846,
+        107.79244690995108,
+        544.8966080749786,
+        564.8131254995883
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 610,
+  "image_sha256": "d9e43d7f230f9c47f22b8b89689724dd241bd37a7446e7246f249c9432763f16",
+  "image_type": "photo",
+  "image_width": 1080,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "two close-up faces",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:45:43.957776+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 123,
+  "status": "reviewed"
+}

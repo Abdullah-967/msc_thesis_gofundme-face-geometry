@@ -1,0 +1,12 @@
+column,description,source
+campaign_id,Campaign key (join key to fs1.csv),campaign_id
+raised_30d,"Sum of donations with 0<=t<=30d. Target helper, not a feature","donation_time, donation_amount"
+n_source_rows,Raw rows for this id (>1 = repeat). Audit only; not a feature,campaign_id
+category_all,"All listed categories, pipe-joined. Not a feature",category
+city,"City string, raw. Not a feature",city
+state_code,"Two-letter code parsed from city ('City, ST'). Not a feature",city
+launch_date,"Launch timestamp, US-Eastern-like recorded clock. For time-blocked splits; not a feature",launch_date
+is_quarantined,1 if flagged by the Stage-1 post-launch text sieve. Audit only; not a feature,text_sanitized.csv
+desc_chars_raw,Characters in uncleaned clean_description. Audit only; not a feature,clean_description
+desc_words_raw,Whitespace-separated words in uncleaned clean_description. Audit only; not a feature,clean_description
+mean_word_length_raw,desc_chars_raw / desc_words_raw on uncleaned clean_description. Audit only; not a feature,clean_description

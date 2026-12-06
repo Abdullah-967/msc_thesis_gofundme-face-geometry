@@ -1,0 +1,60 @@
+{
+  "campaign_id": "robert-and-gennys-family",
+  "category": "Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        274.67366794223324,
+        78.95669401412931,
+        349.1143987162303,
+        193.39542938310979
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        786.8703378946605,
+        41.180800785533734,
+        886.8653493821191,
+        145.6200350057684
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        489.10741479867244,
+        384.4970068924753,
+        557.9928671566995,
+        465.6040717656362
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        609.1014285836228,
+        445.6050694681444,
+        685.7642707240078,
+        512.2684104597836
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 649,
+  "image_sha256": "21ef2b0b1e3096fab4a07a35738fe5e1cf4c8e827d905f29e4386752371f28f1",
+  "image_type": "photo",
+  "image_width": 1150,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "family of four, sunglasses",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:48:37.319165+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 163,
+  "status": "reviewed"
+}

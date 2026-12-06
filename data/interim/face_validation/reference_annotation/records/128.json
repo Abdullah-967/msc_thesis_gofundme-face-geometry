@@ -1,0 +1,42 @@
+{
+  "campaign_id": "mom-and-child-in-tallahassee",
+  "category": "Emergency",
+  "checked": true,
+  "confirm_no_faces": false,
+  "faces": [
+    {
+      "ambiguous": false,
+      "box_px": [
+        319.335718039469,
+        142.70618493752318,
+        471.43441039184205,
+        358.10606717065275
+      ]
+    },
+    {
+      "ambiguous": false,
+      "box_px": [
+        534.7356002725985,
+        56.546232044271335,
+        682.4383766610301,
+        310.6301747600854
+      ]
+    }
+  ],
+  "has_animal": false,
+  "image_height": 514,
+  "image_sha256": "c77fd521e06a739eb2bc22aff119e7a2cad83d1af8af921d3ce671b88f7e54ea",
+  "image_type": "stock",
+  "image_width": 910,
+  "is_collage": false,
+  "is_drawing": false,
+  "is_photo_of_photo": false,
+  "needs_followup": false,
+  "notes": "stock-style photo with watermark",
+  "protocol_accepted": true,
+  "protocol_sha256": "c8947d0fad5ca4f5e94b8e6fa3db64aa8c0a96ee5d275335b212b9856ce659b7",
+  "reviewed_at": "2026-11-01T19:45:52.777482+00:00",
+  "reviewer": "Abdullah",
+  "sample_idx": 128,
+  "status": "reviewed"
+}

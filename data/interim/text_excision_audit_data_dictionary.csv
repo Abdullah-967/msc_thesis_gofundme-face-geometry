@@ -1,0 +1,9 @@
+column,description,source
+campaign_id,Campaign key on which an excision or fallback event fired,campaign_id
+rule_id,"Rule identifier: R1_header, R2_post_launch_date, R3_state_mutation, R4_verbatim_update, or never_zero_fallback",Stage-2 sanitizer
+char_start,Zero-based inclusive start character index in clean_description,Stage-2 sanitizer
+char_end,Zero-based exclusive end character index in clean_description,Stage-2 sanitizer
+words_removed,Whitespace word count inside the excised character span,Stage-2 sanitizer
+fallback_triggered,1 if never-zero fallback modified or replaced the raw rule cut,Never-zero guard
+matched_trigger,Substring or resolved post-launch date that triggered the excision,Stage-2 sanitizer
+excised_text,Exact substring excised from clean_description,Stage-2 sanitizer
